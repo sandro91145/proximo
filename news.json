@@ -1,0 +1,3017 @@
+{
+ "updated": "2026-12-19T11:04:05Z",
+ "sections": {
+  "local": {
+   "name": "Lisboa & Margem Sul",
+   "items": [
+    {
+     "title": "Urbanos de Lisboa da CP afetados por greve dos maquinistas",
+     "link": "https://observador.pt/liveblogs/urbanos-de-lisboa-da-cp-comecam-a-ser-afetados-por-greve-dos-maquinistas/",
+     "source": "Observador",
+     "time": "2026-12-19T08:51:48Z",
+     "summary": "Hoje inicia-se a greve parcial dos maquinistas nos serviços Urbanos de Lisboa da CP. Na atualidade nacional também se aguardam notícias sobre a intervenção cirúrgica a que André Ventura foi submetido.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/04/03140647/40380252.jpg"
+    },
+    {
+     "title": "Lisboa aprova hotel de cinco estrelas no Palacete Iglésias",
+     "link": "https://observador.pt/2026/12/19/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/",
+     "source": "Observador",
+     "time": "2026-12-19T00:20:40Z",
+     "summary": "CML aprovou a requalificação do Palacete Iglésias para um hotel de cinco estrelas com 106 quartos. PS acusa a maioria de \"perdoar\" 400 mil euros em compensações urbanísticas.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:432/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/05/13190227/ilacerda-visita-guiada-bordalo-pinheiro130-scaled.jpg"
+    },
+    {
+     "title": "Despiste de pesado corta A1 em Vila Franca de Xira. Condutor acusou taxa de álcool de 2,76 g/l",
+     "link": "https://cnnportugal.iol.pt/despiste-de-pesado/a1/despiste-de-pesado-corta-a1-em-vila-franca-de-xira-condutor-acusou-taxa-de-alcool-de-2-76-g-l/20261218/6b25c0ef0cf2c0fc744ba4ae",
+     "source": "CNN Portugal",
+     "time": "2026-12-18T23:25:35Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/668eba8bd34e04989222fe5e/og/cnn"
+    },
+    {
+     "title": "Jornalista da CMTV detido pela PJ enquanto realizava cobertura a assalto em Cascais",
+     "link": "https://www.rtp.pt/noticias/economia/jornalista-da-cmtv-detido-pela-pj-enquanto-realizava-cobertura-a-assalto-em-cascais_n1786668",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:02:07Z",
+     "summary": "Um jornalista da CMTV foi hoje detido pela Polícia Judiciária em Cascais, distrito de Lisboa, enquanto realizava a cobertura a um assalto na via pública, denunciou a Comissão da Carteira Profissional de Jornalista…",
+     "image": null
+    },
+    {
+     "title": "Lisboa admite atrasos significativos nos túneis de drenagem",
+     "link": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-admite-atrasos-significativos-nos-tuneis-de-drenagem-e-prorroga-conclusao-ate-2029/",
+     "source": "ECO",
+     "time": "2026-12-18T20:20:49Z",
+     "summary": "A construção dos túneis de drenagem em Lisboa “registou atrasos significativos” no âmbito da prorrogação até 2029 da conclusão da execução física dos projetos previstos no empréstimo do BEI.",
+     "image": "https://eco.imgix.net/uploads/2026/01/cropped-6p1a5541.jpg"
+    },
+    {
+     "title": "Ardina por um dia termina em Setúbal depois de afirmação plena em Alcochete",
+     "link": "https://osetubalense.com/ultimas/ardina-por-um-dia-termina-em-setubal-depois-de-afirmacao-plena-em-alcochete/",
+     "source": "O Setubalense",
+     "time": "2026-12-18T18:44:02Z",
+     "summary": "Terceira edição, a exemplo das anteriores, ficou marcada pela participação de autarcas e pela recetividade das populações em apoiar os bombeiros",
+     "image": null
+    },
+    {
+     "title": "Lions Clube de Setúbal apoia famílias carenciadas",
+     "link": "https://osetubalense.com/local/setubal/lions-clube-de-setubal-apoia-familias-carenciadas/",
+     "source": "O Setubalense",
+     "time": "2026-12-18T17:56:51Z",
+     "summary": "Iniciativa contou com o apoio da União das Freguesias de Setúbal",
+     "image": null
+    },
+    {
+     "title": "Ana Clara Birrento reeleita a provedora da Santa Casa de Azeitão",
+     "link": "https://osetubalense.com/local/setubal/ana-clara-birrento-reeleita-a-provedora-da-santa-casa-de-azeitao/",
+     "source": "O Setubalense",
+     "time": "2026-12-18T17:53:07Z",
+     "summary": "É provedora da Santa Casa da Misericórdia de Azeitão há cerca de 4 anos",
+     "image": null
+    },
+    {
+     "title": "Regresso de Maria das Dores Meira apontado para janeiro do próximo ano",
+     "link": "https://osetubalense.com/local/setubal/regresso-de-maria-das-dores-meira-apontado-para-janeiro-do-proximo-ano/",
+     "source": "O Setubalense",
+     "time": "2026-12-18T17:49:41Z",
+     "summary": "Presidente da autarquia setubalense anunciou na noite de quinta-feira que foi constituída arguida no processo referente ao seu último mandato",
+     "image": null
+    },
+    {
+     "title": "Mercado de Natal traz espírito festivo à Praça da Liberdade, na Costa da Caparica",
+     "link": "https://almadense.pt/cidade/mercado-de-natal-traz-espirito-festivo-a-praca-da-liberdade-na-costa-da-caparica/",
+     "source": "Almadense",
+     "time": "2026-12-18T16:25:09Z",
+     "summary": "A Praça da Liberdade, na Costa da Caparica, vai receber, entre 18 e 23 de dezembro, um Mercado de Natal, com várias propostas para quem procura presentes e produtos associados à época festiva. Durante seis dias, o…",
+     "image": "https://almadense.pt/wp-content/uploads/2026/12/feira-natal.jpg"
+    },
+    {
+     "title": "Almada fixa taxa de IMI em 0,35% para 2027",
+     "link": "https://almadense.pt/politica/almada-fixa-imi-em-035-para-2027/",
+     "source": "Almadense",
+     "time": "2026-12-18T14:59:35Z",
+     "summary": "A Assembleia Municipal de Almada aprovou, a 17 de dezembro, a fixação do Imposto Municipal sobre Imóveis (IMI) nos 0,35% para o ano de 2027, mantendo desta forma a taxa aplicada no ano anterior. A decisão contou com os…",
+     "image": "https://almadense.pt/wp-content/uploads/2019/07/PraçaMFA.jpg"
+    },
+    {
+     "title": "Cine Incrível recebe concerto de tributo aos Led Zeppelin",
+     "link": "https://almadense.pt/cultura/cine-incrivel-recebe-concerto-de-tributo-aos-led-zeppelin/",
+     "source": "Almadense",
+     "time": "2026-12-18T09:44:34Z",
+     "summary": "O Cine Incrível, em Almada Velha, recebe este sábado, 19 de dezembro, um concerto dos LEDON – The Led Zeppelin Attitude Band, um projeto musical dedicado à homenagem à influente banda britânica Led Zeppelin. Com cerca…",
+     "image": "https://almadense.pt/wp-content/uploads/2023/08/cine-incrivel.jpeg"
+    },
+    {
+     "title": "Futuro do Ginjal em debate esta sexta-feira em Cacilhas",
+     "link": "https://almadense.pt/cidade/futuro-do-ginjal-em-debate-esta-sexta-feira-em-cacilhas/",
+     "source": "Almadense",
+     "time": "2026-12-17T18:58:47Z",
+     "summary": "O futuro do cais do Ginjal, em Cacilhas, vai estar em debate esta sexta-feira, 18 de dezembro, numa conversa aberta promovida pelo Movimento Ginjal Memória e Futuro. A iniciativa está marcada para as 18h30, na Erodita…",
+     "image": "https://almadense.pt/wp-content/uploads/2026/08/020_ginjal-11-scaled.jpg"
+    },
+    {
+     "title": "Passe Navegante mantém preço em 2027",
+     "link": "https://almadense.pt/mobilidade/passe-navegante-mantem-preco-em-2027/",
+     "source": "Almadense",
+     "time": "2026-12-17T18:31:59Z",
+     "summary": "O preço do passe Navegante não vai aumentar em 2027. A manutenção dos preços foi aprovada por unanimidade pelo Conselho Metropolitano de Lisboa, durante uma reunião realizada esta quinta-feira, diz 17 de dezembro. “Será…",
+     "image": "https://almadense.pt/wp-content/uploads/2026/12/autocarro-carris.jpg"
+    },
+    {
+     "title": "Quanto ganha um presidente de Junta? Em Lisboa, há seis a trabalhar a part-time",
+     "link": "https://amensagem.pt/2026/12/17/quanto-ganha-ordenado-presidente-junta-freguesia-lisboa/",
+     "source": "A Mensagem de Lisboa",
+     "time": "2026-12-17T15:42:22Z",
+     "summary": "Tantas vezes vemos o ordenados de um presidente da Câmara escrutinado, mas e o dos presidentes da Junta, que estão na primeira linha do poder local? Talvez não saiba que nem todos ganham o mesmo, que nem todos fazem…",
+     "image": "https://i0.wp.com/amensagem.pt/wp-content/uploads/2026/12/abertura_mix_v4_2560_web.png?fit=1024%2C576&ssl=1"
+    },
+    {
+     "title": "Feijó recebe Mercadinho de Natal de 18 a 20 de dezembro",
+     "link": "https://almadense.pt/cidade/feijo-recebe-mercadinho-de-natal-de-18-a-20-de-dezembro/",
+     "source": "Almadense",
+     "time": "2026-12-16T17:22:19Z",
+     "summary": "A Praça Urbano Tavares Rodrigues, no Feijó, vai receber um Mercadinho de Natal entre os dias 18 e 20 de dezembro. A iniciativa, organizada pela Junta da União das Freguesias de Laranjeiro e Feijó, pretende assinalar a…",
+     "image": "https://almadense.pt/wp-content/uploads/2024/12/unnamed-22.jpg"
+    },
+    {
+     "title": "Um circo demolido e o sonho de uma Lisboa à francesa: quem se lembra do Price?",
+     "link": "https://amensagem.pt/2026/12/16/circo-lisboa-price-demolido-coliseu/",
+     "source": "A Mensagem de Lisboa",
+     "time": "2026-12-16T14:16:36Z",
+     "summary": "Era um dos lugares mais queridos de Lisboa nos finais do século XIX. Ouviu falar do Teatro Circo Price? Ali, na antiga Rua do Salitre, nas proximidades da atual Avenida da Liberdade, sob a cúpula sustentada por vigas de…",
+     "image": "https://i0.wp.com/amensagem.pt/wp-content/uploads/2026/12/Construcao-da-Cupula-Credito-Site-do-Coliseu-dos-Recreios.jpg?fit=800%2C495&ssl=1"
+    },
+    {
+     "title": "Em Benfica, o Natal ainda se encomenda à florista",
+     "link": "https://amensagem.pt/2026/12/16/florista-carvera-benfica-abetos-arvore-natal-natural/",
+     "source": "A Mensagem de Lisboa",
+     "time": "2026-12-16T13:50:50Z",
+     "summary": "Dá-se pela loja antes de se dar com ela: há um abeto à porta, ainda sem enfeites, à espera de quem o encomendou. Ali, jaz rodeado do cheiro de outras flores menos famosas nesta época. Quem não a conhece, encontra a…",
+     "image": "https://i0.wp.com/amensagem.pt/wp-content/uploads/2026/12/Florista-Carvera-15-scaled.jpg?fit=1024%2C683&ssl=1"
+    },
+    {
+     "title": "Trabalhadores do Metro Sul do Tejo voltam à greve no Natal e na passagem de ano",
+     "link": "https://almadense.pt/mobilidade/trabalhadores-do-metro-sul-do-tejo-voltam-a-greve-no-natal-e-na-passagem-de-ano/",
+     "source": "Almadense",
+     "time": "2026-12-15T17:00:31Z",
+     "summary": "Os trabalhadores do Metro Sul do Tejo (MST) vão voltar à greve durante o período de Natal e na passagem de ano. As paralisações poderão afetar as deslocações nos concelhos de Almada e do Seixal e foram convocadas pelo…",
+     "image": "https://almadense.pt/wp-content/uploads/2026/12/greves-1024x402.jpg"
+    },
+    {
+     "title": "Almada abre candidaturas a apoios de 5 mil euros para casas afetadas pelo ruído dos aviões",
+     "link": "https://almadense.pt/cidade/almada-abre-candidaturas-a-apoios-de-5-mil-euros-para-casas-afetadas-pelo-ruido-dos-avioes/",
+     "source": "Almadense",
+     "time": "2026-12-15T15:17:35Z",
+     "summary": "As candidaturas ao Programa “Menos Ruído” já estão abertas em Almada e decorrem até 1 de fevereiro de 2027, às 23h59, informou a autarquia. A iniciativa disponibiliza apoios financeiros até 5 mil euros para melhorar o…",
+     "image": "https://almadense.pt/wp-content/uploads/2026/01/aviao-almada.jpg"
+    },
+    {
+     "title": "Projeto de dois anos quer tornar a Carris Metropolitana mais inclusiva",
+     "link": "https://almadense.pt/mobilidade/projeto-de-dois-anos-quer-tornar-a-carris-metropolitana-mais-inclusiva/",
+     "source": "Almadense",
+     "time": "2026-12-15T08:07:58Z",
+     "summary": "A Transportes Metropolitanos de Lisboa (TML) lançou um projeto destinado a identificar barreiras à utilização dos transportes públicos e propor medidas que tornem a Carris Metropolitana mais inclusiva. A iniciativa…",
+     "image": "https://almadense.pt/wp-content/uploads/2024/07/carris-cova.jpg"
+    },
+    {
+     "title": "André Moz Caldas: “As freguesias de Lisboa estão a fazer omeletes com muito poucos ovos”",
+     "link": "https://amensagem.pt/2026/12/15/andre-moz-caldas-freguesias-lisboa-50-anos-poder-local-assembleia-municipal/",
+     "source": "A Mensagem de Lisboa",
+     "time": "2026-12-15T08:01:02Z",
+     "summary": "André Moz Caldas, que coisas que tomamos por garantidas, hoje, só nos chegaram com o poder autárquico?É mais fácil perceber isso fora de Lisboa do que em Lisboa. Porquê?!Porque em Lisboa, antes da existência do poder…",
+     "image": "https://i0.wp.com/amensagem.pt/wp-content/uploads/2026/12/20261213-Andre-Caldas-Mensagem-de-Lisboa_CA-23-scaled.jpg?fit=1024%2C683&ssl=1"
+    },
+    {
+     "title": "A tarde em que o direito à habitação voltou às ruas",
+     "link": "https://lisboaparapessoas.pt/2026/12/14/marcha-direito-habitacao-lisboa-acampada/",
+     "source": "Lisboa Para Pessoas",
+     "time": "2026-12-14T12:16:34Z",
+     "summary": "No sábado, alguns milhares de pessoas marcharam em Lisboa pelo direito à habitação. O protesto, convocado pelo movimento Casa Para Viver, encheu as ruas do Chiado e da Baixa, tendo terminado com concertos no Largo José…",
+     "image": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/manifcasaparaviverdez26_01-819x1024.jpg"
+    },
+    {
+     "title": "Bilhetes, postais, fotografias: o que fica “perdido” nos livros das bibliotecas de Lisboa",
+     "link": "https://lisboaparapessoas.pt/2026/12/14/objectos-perdidos-livros-bibliotecas-lisboa/",
+     "source": "Lisboa Para Pessoas",
+     "time": "2026-12-14T11:54:21Z",
+     "summary": "Há quase um ano que a rede de Bibliotecas de Lisboa mostra, no Instagram, os objectos que vão aparecendo dentro dos livros oferecidos ou devolvidos. O artigo Bilhetes, postais, fotografias: o que fica “perdido” nos…",
+     "image": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/bibliotecaslisboaesquecido.jpg"
+    },
+    {
+     "title": "Lisboa ganha fórum para discutir e melhorar a inclusão nos transportes públicos",
+     "link": "https://lisboaparapessoas.pt/2026/12/13/forum-inclusao-transportes-publicos-tml/",
+     "source": "Lisboa Para Pessoas",
+     "time": "2026-12-13T19:58:04Z",
+     "summary": "Com um investimento previsto de 660 mil euros, o Fórum para a Inclusão nos Transportes Públicos (FIT) vai reunir entidades de diferentes sectores da sociedade para pensar soluções que promovam a acessibilidade, a…",
+     "image": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/tmlforuminclusaotransportes_01.jpg"
+    },
+    {
+     "title": "O que tinha o Orçamento Municipal de Lisboa para 2027 que a oposição chumbou?",
+     "link": "https://lisboaparapessoas.pt/2026/12/12/orcamento-municipal-lisboa-2027-chumbado/",
+     "source": "Lisboa Para Pessoas",
+     "time": "2026-12-12T15:03:43Z",
+     "summary": "Pela primeira vez desde que Carlos Moedas está à frente da Câmara de Lisboa, o Orçamento Municipal foi chumbado. A proposta de perto de 1,5 mil milhões de euros para 2027 foi aprovada pelo Executivo, no qual Moedas tem…",
+     "image": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/orcamentolisboa27_01.jpg"
+    }
+   ]
+  },
+  "portugal": {
+   "name": "Portugal & Mundo",
+   "items": [
+    {
+     "title": "Quer ter ossos mais fortes à medida que envelhece? Há três exercícios que deve começar a fazer",
+     "link": "https://cnnportugal.iol.pt/envelhecimento-saudavel/bem-estar/quer-ter-ossos-mais-fortes-a-medida-que-envelhece-ha-tres-exercicios-que-deve-comecar-a-fazer/20261219/6b213d67d34e442fdd39f378",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T11:00:00Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/6b214358d34e442fdd39f380/og/cnn"
+    },
+    {
+     "title": "Homem de 26 anos mata namorada à facada em Viseu. Suspeito já tinha processo por violência doméstica",
+     "link": "https://cnnportugal.iol.pt/viseu/marzovelos/homem-de-26-anos-mata-namorada-a-facada-em-viseu-suspeito-ja-tinha-processo-por-violencia-domestica/20261219/6b26607c0cf29f111c0f7650",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T10:46:18Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/67fe4a40d34e3f0bae9cf45e/og/cnn"
+    },
+    {
+     "title": "Soldado condenado por ter lucrado com a detenção de Maduro",
+     "link": "https://observador.pt/2026/12/19/soldado-norte-americano-condenado-por-fraude-apos-apostar-416-mil-dolares-na-detencao-de-maduro/",
+     "source": "Observador",
+     "time": "2026-12-19T10:45:31Z",
+     "summary": "Gannon Ken Van Dyke usou informação confidencial da operação militar que deteve o líder venezuelano para lucrar no Polymarket. Sentença será conhecida a 25 de junho e pode enfrentar 20 anos de prisão.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19102107/gettyimages-2308159837-scaled.jpg"
+    },
+    {
+     "title": "GNR deteve três estrangeiros e desmantelou rede de apoio ao narcotráfico",
+     "link": "https://cnnportugal.iol.pt/gnr/benavente/gnr-deteve-tres-estrangeiros-e-desmantelou-rede-de-apoio-ao-narcotrafico/20261219/6b265f5b0cf29f111c0f764f",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T10:41:29Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/6282a0f60cf2ea4f0a4aa83c/og/cnn"
+    },
+    {
+     "title": "Incêndio em apartamento provoca quatro desalojados em Castelo Branco",
+     "link": "https://www.rtp.pt/noticias/pais/incendio-em-apartamento-provoca-quatro-desalojados-em-castelo-branco_n1786710",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T10:37:35Z",
+     "summary": "Um incêndio num apartamento num prédio em Castelo Branco provocou esta madrugada quatro desalojados, disseram à Lusa fontes da Proteção Civil.",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/4c/4c4d0575e2212774600b6825add4f73c.jpg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Um investigador principal deixa a Google e alerta para o risco de \"um Chernobyl da IA\"",
+     "link": "https://cnnportugal.iol.pt/deepmind/google/um-investigador-principal-deixa-a-google-e-alerta-para-o-risco-de-um-chernobyl-da-ia/20261219/6b265d280cf29f111c0f764c",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T10:32:05Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/644849730cf2c84d7fd31f4f/og/cnn"
+    },
+    {
+     "title": "Menos de 40 lobos-ibéricos a sul do Douro enfrentam isolamento genético",
+     "link": "https://sicnoticias.pt/especiais/mundo-dos-animais/2026-12-19-menos-de-40-lobos-ibericos-a-sul-do-douro-enfrentam-isolamento-genetico-35b64ff5",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T10:30:00Z",
+     "summary": "Um novo estudo sugere que a mortalidade, em particular a associada à atividade humana, poderá estar a contribuir para agravar o risco de extinção desta subpopulação.",
+     "image": null
+    },
+    {
+     "title": "Quatro mortos no primeiro dia da campanha de segurança rodoviária Natal e Ano Novo",
+     "link": "https://sicnoticias.pt/pais/2026-12-19-quatro-mortos-no-primeiro-dia-da-campanha-de-seguranca-rodoviaria-natal-e-ano-novo-0494a061",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T10:24:37Z",
+     "summary": "A GNR e a PSP registaram um aumento significativo de infrações, incluindo excesso de velocidade e condução sob influência do álcool.",
+     "image": null
+    },
+    {
+     "title": "Homem detido na Trofa por ameaçar mãe e dois irmãos",
+     "link": "https://cnnportugal.iol.pt/trofa/gnr-detido/homem-detido-na-trofa-por-ameacar-mae-e-dois-irmaos/20261219/6b265b2d0cf2c0fc744ba4d7",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T10:22:55Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/63ab2f500cf255d6e142d888/og/cnn"
+    },
+    {
+     "title": "Homem detido por violência doméstica e tráfico de droga na Trofa",
+     "link": "https://sicnoticias.pt/pais/2026-12-19-homem-detido-por-violencia-domestica-e-trafico-de-droga-na-trofa-aad3527b",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T10:17:24Z",
+     "summary": "O homem terá ameaçado a mãe, de 54 anos, e dois irmãos maiores de idade.",
+     "image": null
+    },
+    {
+     "title": "Incêndio em apartamento de Castelo Branco provoca quatro desalojados e sete feridos ligeiros",
+     "link": "https://sicnoticias.pt/pais/2026-12-19-incendio-em-apartamento-de-castelo-branco-provoca-quatro-desalojados-e-sete-feridos-ligeiros-5d12aed8",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T10:14:25Z",
+     "summary": "O apartamento, habitualmente ocupado por estudantes, estava vazio no momento do incêndio.",
+     "image": null
+    },
+    {
+     "title": "Quatro mortos no primeiro dia da campanha Natal e Ano Novo",
+     "link": "https://observador.pt/2026/12/19/quatro-mortos-no-primeiro-dia-da-campanha-de-seguranca-rodoviaria-natal-e-ano-novo/",
+     "source": "Observador",
+     "time": "2026-12-19T10:12:30Z",
+     "summary": "A campanha de segurança rodoviária vai decorrer até 3 de janeiro de 2027. Nas primeiras 24 horas foram detidas quase 80 pessoas por crimes rodoviários. Registaram-se mais de 470 acidentes.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19093547/27720407.jpg"
+    },
+    {
+     "title": "Polícia Judiciária apreendeu 100 milhões de bens este ano",
+     "link": "https://observador.pt/2026/12/19/policia-judiciaria-apreendeu-100-milhoes-de-bens-diretor-de-gabinete-de-recuperacao-assume-necessidade-de-nao-deixar-que-crime-compense/",
+     "source": "Observador",
+     "time": "2026-12-19T10:08:21Z",
+     "summary": "O Gabinete de Recuperação de Ativos da PJ apreendeu e arrestou este ano bens no valor de mais de 100 milhões de euros. A plataforma informática para gestão de bens apreendidos ficará pronta em 2027.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3500:1968:nowe:0:182/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/09/16155534/gettyimages-2227549646.jpg"
+    },
+    {
+     "title": "Duas pessoas morreram e 12 ficaram feridas em choque em cadeia na A1",
+     "link": "https://sicnoticias.pt/pais/2026-12-19-video-duas-pessoas-morreram-e-12-ficaram-feridas-em-choque-em-cadeia-na-a1-b40b69e4",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T09:54:27Z",
+     "summary": "O jornalista da SIC Miguel Ângelo Marques acompanhou, ao longo da noite, as operações das autoridades no local.",
+     "image": null
+    },
+    {
+     "title": "China acusa Japão de ameaçar estabilidade regional com reforço militar",
+     "link": "https://www.rtp.pt/noticias/mundo/china-acusa-japao-de-ameacar-estabilidade-regional-com-reforco-militar_n1786692",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T09:47:38Z",
+     "summary": "A China apresentou um protesto formal ao Japão pela revisão da sua estratégia de segurança nacional, considerando que os novos planos de Tóquio contrariam os compromissos assumidos no pós-guerra e ameaçam a paz e a…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/aa/aad013843cf7acd917c60e3ae61f496c.JPG?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Justiça peruana confirma pena de 14 anos de prisão para ex-Presidente Vizcarra",
+     "link": "https://www.rtp.pt/noticias/mundo/justica-peruana-confirma-pena-de-14-anos-de-prisao-para-ex-presidente-vizcarra_n1786694",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T09:46:24Z",
+     "summary": "A justiça peruana confirmou na sexta-feira a pena de 14 anos de prisão aplicada ao antigo Presidente Martín Vizcarra (2018-2020), condenado por receber subornos de empresas de construção civil.",
+     "image": null
+    },
+    {
+     "title": "\"Empréstimos de Natal sem juro\": bancos estão a oferecer créditos no Facebook?",
+     "link": "https://sicnoticias.pt/sicverifica/2026-12-19-emprestimos-de-natal-sem-juro-bancos-estao-a-oferecer-creditos-no-facebook--de9c4ebd",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T09:45:00Z",
+     "summary": "A pressão financeira típica do final do ano tornou-se um terreno fértil para a multiplicação de ofertas de crédito nas plataformas digitais, que prometem soluções rápidas para os encargos da quadra natalícia. Entre as…",
+     "image": null
+    },
+    {
+     "title": "Estados Unidos preparam deportação de mais de 4.400 refugiados da Somália",
+     "link": "https://www.rtp.pt/noticias/mundo/estados-unidos-preparam-deportacao-de-mais-de-4-400-refugiados-da-somalia_n1786707",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T09:42:17Z",
+     "summary": "O Departamento de Segurança Nacional vai poder iniciar os procedimentos para expulsar dos Estados Unidos da América (EUA) mais de 4.400 cidadãos somalis com estatuto de refugiado, anunciou sexta-feira o Governo…",
+     "image": null
+    },
+    {
+     "title": "Da árvore ao papel de embrulho: como ter um Natal mais amigo do ambiente",
+     "link": "https://sicnoticias.pt/pais/2026-12-19-dicas-para-um-natal-mais-ecologico-como-reduzir-o-impacto-ambiental-das-festas-9aaf652e",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T09:30:00Z",
+     "summary": "Árvore natural ou artificial? O que fazer à árvore depois das festas? E que materiais escolher para embrulhar os presentes? Há várias formas de reduzir o desperdício e tornar a quadra festiva mais sustentável.",
+     "image": null
+    },
+    {
+     "title": "Roménia condena ataques contra navios nas suas águas e menciona a \"ameaça russa\"",
+     "link": "https://sicnoticias.pt/especiais/guerra-russia-ucrania/2026-12-19-romenia-condena-ataques-contra-navios-nas-suas-aguas-e-menciona-a-ameaca-russa-90ad5cf8",
+     "source": "SIC Notícias",
+     "time": "2026-12-19T09:27:18Z",
+     "summary": "Drones atacaram o petroleiro Oris Sofi, com bandeira do Panamá, e os navios GMA Sultan, com bandeira do Togo, e Queen B II, com bandeira do Chipre, nas proximidades de Sulina, um porto romeno.",
+     "image": null
+    },
+    {
+     "title": "Pelo menos dez lusodescendentes entre presos políticos indultados na Venezuela",
+     "link": "https://www.rtp.pt/noticias/mundo/pelo-menos-dez-lusodescendentes-entre-presos-politicos-indultados-na-venezuela_n1786687",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:58:40Z",
+     "summary": "Pelo menos dez lusodescendentes são abrangidos pelo indulto decretado recentemente a mais de 1.000 presos políticos pela presidente interina da Venezuela, Delcy Rodríguez, confirmou a Lusa.",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/97/97ac346f2be342e5e916485285c10049.JPG?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Tribunal impede Trump de utilizar Guantánamo para detenção de migrantes",
+     "link": "https://www.rtp.pt/noticias/mundo/tribunal-impede-trump-de-utilizar-guantanamo-para-detencao-de-migrantes_n1786680",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:55:56Z",
+     "summary": "Uma juíza norte-americana considerou na sexta-feira que o Governo de Donald Trump não pode deter migrantes a aguardar expulsão na base militar de Guantánamo.",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/18/1827b51514dc3c831d4c891e81be0896.JPG?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Urbanos de Lisboa da CP afetados por greve dos maquinistas",
+     "link": "https://observador.pt/liveblogs/urbanos-de-lisboa-da-cp-comecam-a-ser-afetados-por-greve-dos-maquinistas/",
+     "source": "Observador",
+     "time": "2026-12-19T08:51:48Z",
+     "summary": "Hoje inicia-se a greve parcial dos maquinistas nos serviços Urbanos de Lisboa da CP. Na atualidade nacional também se aguardam notícias sobre a intervenção cirúrgica a que André Ventura foi submetido.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/04/03140647/40380252.jpg"
+    },
+    {
+     "title": "Três feridos e centenas retirados de casa devido a ataque noturno ucraniano",
+     "link": "https://www.rtp.pt/noticias/mundo/tres-feridos-e-centenas-retirados-de-casa-devido-a-ataque-noturno-ucraniano_n1786702",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:39:45Z",
+     "summary": "Três pessoas ficaram feridas e centenas de outras precisaram de ser retiradas de casa devido a um ataque noturno ucraniano contra a região russa de Rostov, que faz fronteira com as regiões ucranianas anexadas de Donetsk…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/a2/a2f2fdad5103c17d2a7735f8d7de8e99.jpg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Lula critica orçamento de 2027 e acusa Congresso de \"quase roubo\"",
+     "link": "https://www.rtp.pt/noticias/mundo/lula-critica-orcamento-de-2027-e-acusa-congresso-de-quase-roubo_n1786695",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:36:59Z",
+     "summary": "O Presidente do Brasil, Lula da Silva, criticou na sexta-feira a aprovação do Orçamento do Estado para 2027 pelo Congresso, em particular uma alteração que destina 68,7 mil milhões de reais (11,3 mil milhões de euros) a…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/75/75fbda93d06201f21fc3d0879a9719b8.JPG?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Português condenado por fraudes de mais de 4 milhões de euros detido no Brasil",
+     "link": "https://www.rtp.pt/noticias/mundo/portugues-condenado-por-fraudes-de-mais-de-4-milhoes-de-euros-detido-no-brasil_n1786681",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:33:44Z",
+     "summary": "Um cidadão português condenado por crimes de burla e falsificação, envolvido em esquemas fraudulentos superiores a quatro milhões de euros, foi detido na sexta-feira em Campinas, no estado brasileiro de São Paulo, para…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/1b/1b7d91cd774db5fa82fc73f4f957a4b7.jpg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "EUA autorizam venda de quase 7 milhões de euros em armamento a Israel",
+     "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/eua-autorizam-venda-de-quase-7-milhoes-de-euros-em-armamento-a-israel_n1786699",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:28:15Z",
+     "summary": "O Governo norte-americano autorizou na sexta-feira a venda de quase 7 mil milhões de dólares (6,56 mil milhões de euros) em armamento a Israel, segundo o jornal The New York Times.",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/84/84d40a7cdc439ec0572c038570b5cae3.JPG?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Japão alerta para possível megassismo após abalo de magnitude 7,4 em Hokkaido",
+     "link": "https://www.rtp.pt/noticias/mundo/japao-alerta-para-possivel-megassismo-apos-abalo-de-magnitude-7-4-em-hokkaido_n1786690",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:24:39Z",
+     "summary": "As autoridades japonesas alertaram para a possibilidade de um sismo de grande magnitude na costa nordeste do país, após um abalo de magnitude 7,4 ter atingido, na sexta-feira, uma zona marítima próxima da ilha de…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/4b/4b1b8439dee97fa743ebd4d3f9a30b3c.jpg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Luigi Mangione condenado a 35 anos por homicídio do diretor da UnitedHealthcare",
+     "link": "https://cnnportugal.iol.pt/luigi-mangione/brian-thompson/luigi-mangione-condenado-a-35-anos-por-homicidio-do-diretor-da-unitedhealthcare/20261219/6b263e6f0cf29f111c0f7633",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T08:21:02Z",
+     "summary": "",
+     "image": null
+    },
+    {
+     "title": "Dois mortos e dois feridos graves em acidente com sete viaturas na A1 em Fátima",
+     "link": "https://www.rtp.pt/noticias/pais/dois-mortos-e-dois-feridos-graves-em-acidente-com-sete-viaturas-na-a1-em-fatima_n1786676",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T08:13:34Z",
+     "summary": "Dois homens morreram e outros dois ficaram feridos com gravidade na sequência do acidente ocorrido sexta-feira à noite na autoestrada 1 (A1), no sentido sul-norte, entre Fátima e Leiria, adiantaram à Lusa fontes…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/81/81d48052367f01b558c7f321805de584.jpg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Ainda tem até 31 de dezembro para pagar menos IRS e talvez menos IMI em 2027. Saiba o que tem de fazer",
+     "link": "https://cnnportugal.iol.pt/irs-2027/e-fatura/ainda-tem-ate-31-de-dezembro-para-pagar-menos-irs-e-talvez-menos-imi-em-2027-saiba-o-que-tem-de-fazer/20261219/6b2168970cf2c0fc744b9dbb",
+     "source": "CNN Portugal",
+     "time": "2026-12-19T08:00:00Z",
+     "summary": "",
+     "image": null
+    },
+    {
+     "title": "Um momento duro. E as tradições de Natal do Observador",
+     "link": "https://observador.pt/newsletters/observadores-premium/um-momento-duro-duas-ideias-de-prenda-e-as-tradicoes-de-natal-do-observador/",
+     "source": "Observador",
+     "time": "2026-12-19T02:59:54Z",
+     "summary": "Após a inundação que obrigou à suspensão das sessões da Caça ao Estripador e Lisboa, foi encontrado um novo espaço e a peça de teatro imersivo está de regresso. Já pode comprar os bilhetes.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/06/25121013/obs-16x9-1.png"
+    },
+    {
+     "title": "Cultura e Justiça firmam acordo para expor arte apreendida",
+     "link": "https://observador.pt/2026/12/19/obras-de-arte-apreendidas-pela-justica-poderao-ser-expostas-ao-publico-antes-de-decisao-judicial-definitiva/",
+     "source": "Observador",
+     "time": "2026-12-19T00:21:21Z",
+     "summary": "Um protocolo entre os ministérios da Justiça e da Cultura, assinado esta sexta-feira, permite que obras de artistas como Ana Jotta ou Helena Almeida, à guarda do Estado, cheguem ao público.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18153320/48317594.jpg"
+    },
+    {
+     "title": "Lisboa aprova hotel de cinco estrelas no Palacete Iglésias",
+     "link": "https://observador.pt/2026/12/19/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/",
+     "source": "Observador",
+     "time": "2026-12-19T00:20:40Z",
+     "summary": "CML aprovou a requalificação do Palacete Iglésias para um hotel de cinco estrelas com 106 quartos. PS acusa a maioria de \"perdoar\" 400 mil euros em compensações urbanísticas.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:432/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/05/13190227/ilacerda-visita-guiada-bordalo-pinheiro130-scaled.jpg"
+    },
+    {
+     "title": "Despiste de pesado corta A1 em Vila Franca de Xira. Condutor acusou taxa de álcool de 2,76 g/l",
+     "link": "https://cnnportugal.iol.pt/despiste-de-pesado/a1/despiste-de-pesado-corta-a1-em-vila-franca-de-xira-condutor-acusou-taxa-de-alcool-de-2-76-g-l/20261218/6b25c0ef0cf2c0fc744ba4ae",
+     "source": "CNN Portugal",
+     "time": "2026-12-18T23:25:35Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/668eba8bd34e04989222fe5e/og/cnn"
+    },
+    {
+     "title": "Conselho de Segurança avança para eleição de secretário-geral interino da ONU",
+     "link": "https://cnnportugal.iol.pt/conselho-de-seguranca-onu/secretario-geral-interino/conselho-de-seguranca-avanca-para-eleicao-de-secretario-geral-interino-da-onu/20261218/6b25be0a0cf2c0fc744ba4ab",
+     "source": "CNN Portugal",
+     "time": "2026-12-18T23:13:14Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/6b245a510cf22114c912b79b/og/cnn"
+    },
+    {
+     "title": "Portugal manifesta \"profundo pesar\" após naufrágio em Lampedusa que fez 15 mortos",
+     "link": "https://www.rtp.pt/noticias/mundo/portugal-manifesta-profundo-pesar-apos-naufragio-em-lampedusa-que-fez-15-mortos_n1786669",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:52:23Z",
+     "summary": "O Ministério dos Negócios Estrangeiros português lamentou hoje o naufrágio ao largo da ilha italiana de Lampedusa, que vitimou pelo menos oito mulheres e sete crianças, manifestando \"profundo pesar\" pelas vítimas.",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/e1/e1aa1ffd3a42e2212be5ce8dc6b52cea.jpg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Trump acha que vai acontecer algo \"muito dramático e positivo em Cuba no prazo de dois anos\"",
+     "link": "https://cnnportugal.iol.pt/donald-trump/cuba/trump-acha-que-vai-acontecer-algo-muito-dramatico-e-positivo-em-cuba-no-prazo-de-dois-anos/20261218/6b25ace40cf2c0fc744ba494",
+     "source": "CNN Portugal",
+     "time": "2026-12-18T22:07:13Z",
+     "summary": "",
+     "image": "https://img.iol.pt/preset/6b16c62d0cf29f111c0f6106/og/cnn"
+    },
+    {
+     "title": "Moscovo rejeita \"ligação russa\" na explosão mortal em fábrica de armamento na Sérvia",
+     "link": "https://www.rtp.pt/noticias/mundo/moscovo-rejeita-ligacao-russa-na-explosao-mortal-em-fabrica-de-armamento-na-servia_n1786650",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:05:16Z",
+     "summary": "O Governo russo rejeitou hoje qualquer \"ligação russa\" à explosão ocorrida há uma semana numa fábrica de armamento na localidade sérvia de Baric, perto de Belgrado, que deixou 16 mortos e 1.700 pessoas a requerer…",
+     "image": null
+    },
+    {
+     "title": "Governo comparticipa compra da casa de Lourdes Castro na Madeira com 300 mil euros",
+     "link": "https://www.rtp.pt/noticias/cultura/governo-comparticipa-compra-da-casa-de-lourdes-castro-na-madeira-com-300-mil-euros_n1786645",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:03:56Z",
+     "summary": "O Governo vai comparticipar a aquisição da casa onde viveu a artista Lourdes de Castro, na Madeira, com 300 mil euros, indicou hoje a ministra da Cultura, vincando que o objetivo é colocar o imóvel ao serviço da…",
+     "image": null
+    }
+   ]
+  },
+  "economia": {
+   "name": "Economia & Trabalho",
+   "items": [
+    {
+     "title": "Preço do pão poderá ter aumentos pontuais em 2027",
+     "link": "https://jornaleconomico.sapo.pt/noticias/preco-do-pao-podera-ter-aumentos-pontuais-em-2027/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T10:59:52Z",
+     "summary": "O preço do pão poderá ter subidas pontuais já no próximo ano devido a “fatores de pressão”, como custos laborais, escassez de mão-de-obra qualificada, energia, transportes e matéria-prima, avançou a ACIP.",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2021/07/pao.jpg"
+    },
+    {
+     "title": "Gigantes automóveis enfrentam 2027 marcado pela incerteza e pressão sobre os lucros",
+     "link": "https://jornaleconomico.sapo.pt/noticias/gigantes-automoveis-enfrentam-um-2027-marcado-pela-incerteza-e-pressao-sobre-os-lucros/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T10:34:20Z",
+     "summary": "Os fabricantes de automóveis, desde os Estados Unidos à Europa, enfrentam uma lista crescente de fatores adversos. GlobalData prevê que a produção mundial de ligeiros atinja 90,96 milhões de unidades em 2026, uma…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2021/07/leitor_5f9282fc210ea_fabricas-automoveis.png"
+    },
+    {
+     "title": "Orçamento da UE até 2034 desagrada a todos no lado português",
+     "link": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/",
+     "source": "ECO",
+     "time": "2026-12-19T10:31:53Z",
+     "summary": "Investimentos europeus em segurança e defesa serão feitos à custa da coesão, acusa a eurodeputada Carla Tavares, correlatora do Parlamento Europeu no orçamento 2028-2034.",
+     "image": "https://eco.imgix.net/uploads/2026/09/cropped-doc202609234782153813257067.jpg"
+    },
+    {
+     "title": "Greve de maquinistas da CP deverá causar \"fortes perturbações\" até quarta-feira",
+     "link": "https://www.rtp.pt/noticias/economia/greve-de-maquinistas-da-cp-devera-causar-fortes-perturbacoes-ate-quarta-feira_n1786712",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T10:19:50Z",
+     "summary": "Na origem da greve dos maquinistas está a valorização salarial e profissional, a melhoria das condições de trabalho, a organização dos tempos de trabalho e de descanso e a garantia de adequadas condições de segurança…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/8f/8f49d9b10da900bb4280fba12b2d7ad6.jpeg?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Comboios sob \"fortes perturbações\" devido a greve",
+     "link": "https://eco.sapo.pt/2026/12/19/comboios-sob-fortes-perturbacoes-devido-a-greve-que-se-prolonga-ate-quarta-feira/",
+     "source": "ECO",
+     "time": "2026-12-19T10:10:30Z",
+     "summary": "Greve parcial prolonga-se até quarta-feira. Sindicato salienta ser \"distinta da greve total” de sexta-feira e da “paralisação prevista para a passagem de ano\".",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-doc202612184831687418-dezembro2026-ac-foto1.jpg"
+    },
+    {
+     "title": "Quatro mortos na estrada no primeiro dia da ação de Natal",
+     "link": "https://eco.sapo.pt/2026/12/19/quatro-mortos-na-estrada-no-primeiro-dia-da-campanha-de-natal-e-ano-novo/",
+     "source": "ECO",
+     "time": "2026-12-19T10:01:00Z",
+     "summary": "Em 24 horas, desde o início da campanha de Natal e Ano Novo de segurança nas estradas, autoridades detiveram quase 80 pessoas por crimes rodoviários.",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-27720407-scaled-1.jpg"
+    },
+    {
+     "title": "Ciberataques disparam e executivos receiam impacto cada vez maior nas empresas",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ciberataques-disparam-e-executivos-receiam-impacto-cada-vez-maior-nas-empresas/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T09:46:28Z",
+     "summary": "O aumento dos ataques informáticos, muitos potenciados pela inteligência artificial, está a levar grandes empresas a reforçar as medidas de proteção e a preparar cenários extremos, incluindo falhas de energia e…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2025/09/Dark-web-ciberataque-1-1024x683.jpg"
+    },
+    {
+     "title": "JAC e Huawei recolhem mais de 25 mil veículos na China por defeito nos travões",
+     "link": "https://www.rtp.pt/noticias/economia/jac-e-huawei-recolhem-mais-de-25-mil-veiculos-na-china-por-defeito-nos-travoes_n1786698",
+     "source": "RTP Notícias",
+     "time": "2026-12-19T09:44:59Z",
+     "summary": "A fabricante automóvel chinesa JAC vai recolher 25.321 veículos da Maextro, a marca de luxo que desenvolve em parceria com a tecnológica Huawei, devido a um defeito que, em circunstâncias extremas, pode inutilizar o…",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/bf/bff64e20a5d8bd51c86031d1be4cc808.JPG?w=800&q=50&auto=format"
+    },
+    {
+     "title": "Estados Unidos autorizam venda de quase 7 mil milhões em armamento a Israel",
+     "link": "https://jornaleconomico.sapo.pt/noticias/estados-unidos-autorizam-venda-de-quase-7-mil-milhoes-em-armamento-a-israel/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T09:17:48Z",
+     "summary": "O Governo norte-americano autorizou na sexta-feira a venda de quase 7 mil milhões de dólares (6,56 mil milhões de euros) em armamento a Israel, segundo o jornal The New York Times.",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2026/02/donald-trump-1.png"
+    },
+    {
+     "title": "Cuba aprova nova lei de investimento estrangeiro para atrair capitais",
+     "link": "https://jornaleconomico.sapo.pt/noticias/cuba-aprova-nova-lei-de-investimento-estrangeiro-para-atrair-capitais/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T09:09:23Z",
+     "summary": "O parlamento cubano aprovou uma nova Lei do Investimento Estrangeiro, destinada a atrair capitais através de diferentes modalidades de investimento, garantias e segurança jurídica, anunciou o vice-primeiro-ministro…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2021/07/Cuba-2-1024x363.jpg"
+    },
+    {
+     "title": "Eurodeputados portugueses rejeitam proposta de orçamento da UE até 2034",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eurodeputados-portugueses-rejeitam-proposta-de-orcamento-da-ue-ate-2034/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T09:02:34Z",
+     "summary": "Os partidos portugueses no Parlamento Europeu são unânimes a rejeitar a proposta do orçamento comunitário até 2034, a maioria com críticas aos cortes nos fundos, enquanto a Iniciativa Liberal (IL) quer uma maior aposta…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2026/11/eu_flag_960x600.jpg"
+    },
+    {
+     "title": "Mais de metade das PME sem competências técnicas internas para agentes de IA, mas 89% preveem aumentar investimento",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mais-de-metade-das-pme-sem-competencias-tecnicas-internas-para-agentes-de-ia-mas-89-preveem-aumentar-investimento/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-19T08:22:00Z",
+     "summary": "A sétima edição do Small and Medium Business Trends Report, realizada junto de 3.100 responsáveis de PME (até 300 colaboradores) em 18 mercados da América do Norte, América Latina, Ásia-Pacífico e Europa, indica que 90%…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2023/09/economia-salesforce-vai-gerar.png"
+    },
+    {
+     "title": "Galp vai recorrer de condenação do Tribunal de Maputo",
+     "link": "https://eco.sapo.pt/2026/12/19/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes/",
+     "source": "ECO",
+     "time": "2026-12-19T02:36:03Z",
+     "summary": "A Galp vai recorrer da decisão judicial do Tribunal Fiscal de Maputo do pagamento de 150 milhões de euros em impostos sobre mais-valias da venda dos seus ativos de gás, adiantou fonte oficial à Lusa.",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-47526862-scaled-1.jpg"
+    },
+    {
+     "title": "IA encarece computadores e baralha retalhistas em 2027",
+     "link": "https://eco.sapo.pt/2026/12/19/ia-encarece-computadores-e-baralha-retalhistas-em-2027-a-industria-esta-mais-imprevisivel-do-que-nunca/",
+     "source": "ECO",
+     "time": "2026-12-19T02:21:36Z",
+     "summary": "A inteligência artificial está a pressionar os preços dos computadores, que já terão encarecido cerca de 15% em 2026. Para 2027, o setor divide-se entre novas subidas e estabilidade, num reflex",
+     "image": "https://eco.imgix.net/uploads/2017/10/cropped-season-1985856_960_720.jpg"
+    },
+    {
+     "title": "Investigador demite-se da Google e teme \"Chernobyl da IA\"",
+     "link": "https://observador.pt/2026/12/19/investigador-de-ia-demite-se-da-google-deepmind-industria-devia-estar-mais-preocupada-com-poderem-provocar-a-chernobyl-da-ia/",
+     "source": "Observador",
+     "time": "2026-12-19T00:26:43Z",
+     "summary": "Neel Nanda, investigador de IA na Google DeepMind, demitiu-se da empresa. \"Indústria está a tentar fazer é algo muito arriscado, à vista de todos, mas o mundo ainda não reagiu.\"",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4092:2295:nowe:0:159/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/02/13181757/gettyimages-2197824127-scaled.jpg"
+    },
+    {
+     "title": "Galp vai recorrer de condenação de 150 milhões",
+     "link": "https://observador.pt/2026/12/19/galp-vai-recorrer-da-condenacao-a-pagar-150-milhoes-em-impostos-sobre-venda-de-ativos-de-gas-em-mocambique/",
+     "source": "Observador",
+     "time": "2026-12-19T00:19:53Z",
+     "summary": "O Tribunal Fiscal de Maputo condenou a Galp a pagar 150 milhões de euros em impostos sobre mais-valias da venda da sua participação na Área 4 da Bacia do Rovuma. A petrolífera quer recorrer.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/26081302/47526862.jpg"
+    },
+    {
+     "title": "CGD quer reforçar investimento em Cabo Verde e destaca potencial económico do arquipélago",
+     "link": "https://www.rtp.pt/noticias/economia/cgd-quer-reforcar-investimento-em-cabo-verde-e-destaca-potencial-economico-do-arquipelago_n1786610",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:13:36Z",
+     "summary": "",
+     "image": null
+    },
+    {
+     "title": "Jornalista da CMTV detido pela PJ enquanto realizava cobertura a assalto em Cascais",
+     "link": "https://www.rtp.pt/noticias/economia/jornalista-da-cmtv-detido-pela-pj-enquanto-realizava-cobertura-a-assalto-em-cascais_n1786668",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:02:07Z",
+     "summary": "Um jornalista da CMTV foi hoje detido pela Polícia Judiciária em Cascais, distrito de Lisboa, enquanto realizava a cobertura a um assalto na via pública, denunciou a Comissão da Carteira Profissional de Jornalista…",
+     "image": null
+    },
+    {
+     "title": "Assembleia Municipal de Coimbra aprova orçamento de 230 milhões de euros para 2027",
+     "link": "https://www.rtp.pt/noticias/economia/assembleia-municipal-de-coimbra-aprova-orcamento-de-230-milhoes-de-euros-para-2027_n1786644",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:01:33Z",
+     "summary": "A Assembleia Municipal de Coimbra aprovou hoje o orçamento para 2027, de 230 milhões de euros (ME), cerca de menos 30 ME face a 2026, devido ao fim do ciclo de financiamento do Plano de Recuperação e Resiliência (PRR).",
+     "image": null
+    },
+    {
+     "title": "HUF cria nova unidade em Tondela com investimento de seis milhões de euros",
+     "link": "https://www.rtp.pt/noticias/economia/huf-cria-nova-unidade-em-tondela-com-investimento-de-seis-milhoes-de-euros_n1786621",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T21:45:08Z",
+     "summary": "A fábrica de componentes de automóveis HUF, sediada em Tondela, apresentou hoje um projeto de ampliação para uma nova unidade fabril, num investimento de seis milhões de euros (ME) que prevê a criação de 40 postos de…",
+     "image": null
+    },
+    {
+     "title": "Oposição são-tomense quer auditoria a receitas do programa Cidadania por Investimento",
+     "link": "https://www.rtp.pt/noticias/economia/oposicao-sao-tomense-quer-auditoria-a-receitas-do-programa-cidadania-por-investimento_n1786618",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T21:43:45Z",
+     "summary": "O MLSTP, oposição são-tomense, anunciou hoje que vai pedir uma auditoria financeira independente às receitas do programa Cidadania por Investimento, após um ex-ministro revelar dificuldades de acesso a mais de 10…",
+     "image": null
+    },
+    {
+     "title": "Presidente da República pede “mais robustez” e “mais recursos” para se “acelerar o ritmo da erradicação da pobreza”",
+     "link": "https://jornaleconomico.sapo.pt/noticias/presidente-da-republica-pede-mais-robustez-e-mais-recursos-para-se-acelerar-o-ritmo-da-erradicacao-da-pobreza/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-18T21:34:26Z",
+     "summary": "António José Seguro falava no fim de uma visita à 38.ª Festa da Comunidade Vida e Paz, na Cantina da Cidade Universitária de Lisboa, durante a qual, ao longo de mais de uma hora, percorreu os vários espaços e serviços…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2026/10/Antonio-Jose-Seguro_2026-1024x683.jpg"
+    },
+    {
+     "title": "Wall Street encerra em alta com Nasdaq a liderar os ganhos",
+     "link": "https://jornaleconomico.sapo.pt/noticias/wall-street-encerra-em-alta-com-nasdaq-a-liderar-os-ganhos/",
+     "source": "O Jornal Económico",
+     "time": "2026-12-18T21:31:38Z",
+     "summary": "Wall Street encerra com ganhos expressivos nesta sexta-feira, com o Nasdaq a avançar novamente após as fortes altas de quinta-feira, apesar das dúvidas renovadas em torno das empresas de tecnologia, particularmente a…",
+     "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2025/04/wall-street.jpg"
+    },
+    {
+     "title": "Esta é a chave do Euromilhões. Jackpot é de 28 milhões",
+     "link": "https://eco.sapo.pt/2026/12/18/esta-e-a-chave-do-euromilhoes-jackpot-e-de-28-milhoes-2/",
+     "source": "ECO",
+     "time": "2026-12-18T20:28:17Z",
+     "summary": "O jackpot desta terça-feira é de 28 milhões de euros, depois de ter sido registado um vencedor do primeiro prémio no sorteio anterior.",
+     "image": "https://eco.imgix.net/uploads/2020/05/cropped-pndr1637.jpg"
+    },
+    {
+     "title": "CEO da Kering terá culpado trabalhadores pela crise da Gucci",
+     "link": "https://eco.sapo.pt/2026/12/18/ceo-da-kering-tera-culpado-trabalhadores-pela-crise-da-gucci/",
+     "source": "ECO",
+     "time": "2026-12-18T20:26:01Z",
+     "summary": "A Gucci representa cerca de 40% das receitas da Kering, e viu as suas vendas recuarem de 10,5 mil milhões de euros em 2022 para seis mil milhões de euros em 2025.",
+     "image": "https://eco.imgix.net/uploads/2026/09/cropped-811437749-17931184683401081-1028394338393862772-n-scaled-1.jpg"
+    },
+    {
+     "title": "Estado adquire por 100 mil euros quadro de Josefa de Óbidos",
+     "link": "https://eco.sapo.pt/2026/12/18/estado-adquire-por-100-mil-euros-quadro-desconhecido-de-josefa-de-obidos/",
+     "source": "ECO",
+     "time": "2026-12-18T20:23:07Z",
+     "summary": "Quadro de Josefa de Óbidos foi adquirido pelo Estado português pelo valor de 100 mil euros em leilão.",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-agnus-dei.png"
+    },
+    {
+     "title": "Lisboa admite atrasos significativos nos túneis de drenagem",
+     "link": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-admite-atrasos-significativos-nos-tuneis-de-drenagem-e-prorroga-conclusao-ate-2029/",
+     "source": "ECO",
+     "time": "2026-12-18T20:20:49Z",
+     "summary": "A construção dos túneis de drenagem em Lisboa “registou atrasos significativos” no âmbito da prorrogação até 2029 da conclusão da execução física dos projetos previstos no empréstimo do BEI.",
+     "image": "https://eco.imgix.net/uploads/2026/01/cropped-6p1a5541.jpg"
+    },
+    {
+     "title": "Costa apresenta proposta orçamental da UE a 15 de janeiro",
+     "link": "https://eco.sapo.pt/2026/12/18/antonio-costa-apresenta-nova-proposta-para-orcamento-da-ue-a-15-de-janeiro/",
+     "source": "ECO",
+     "time": "2026-12-18T20:12:30Z",
+     "summary": "A nova proposta para o próximo Quadro Financeiro Plurianual deverá ser apresentada na semana antes à reunião extraordinária do Conselho Europeu, marcada para 21 de janeiro.",
+     "image": "https://eco.imgix.net/uploads/2026/09/cropped-doc202608264766702913193163.jpg"
+    },
+    {
+     "title": "Ventura vai ser submetido a \"intervenção cirúrgica urgente\"",
+     "link": "https://eco.sapo.pt/2026/12/18/presidente-do-chega-vai-ser-submetido-a-intervencao-cirurgica-urgente/",
+     "source": "ECO",
+     "time": "2026-12-18T20:07:56Z",
+     "summary": "De acordo com um comunicado da direção nacional, o líder do Chega \"terá de ser submetido, ainda hoje, a uma intervenção cirúrgica, que deverá ocorrer nas próximas horas\".",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-48261626-1-scaled-1.jpg"
+    },
+    {
+     "title": "Bónus no abono de família é automático",
+     "link": "https://eco.sapo.pt/2026/12/18/bonus-no-abono-de-familia-e-automatico-mas-so-para-quem-tem-direito-a-prestacao-em-dezembro/",
+     "source": "ECO",
+     "time": "2026-12-18T20:00:52Z",
+     "summary": "Suplemento extraordinário vai chegar a 695 mil famílias até ao final do ano. Governo condiciona a repetição da medida à disponibilidade financeira dos cofres públicos.",
+     "image": "https://eco.imgix.net/uploads/2025/09/cropped-doc202509014557507812342036.jpg"
+    },
+    {
+     "title": "Pedro Sousa Carvalho é o novo diretor adjunto da Lusa",
+     "link": "https://eco.sapo.pt/2026/12/18/pedro-sousa-carvalho-vera-magarreiro-e-joana-haderer-integram-direcao-da-lusa/",
+     "source": "ECO",
+     "time": "2026-12-18T19:41:21Z",
+     "summary": "A direção de informação da Lusa vai tomar posse em janeiro e deverá ainda integrar mais um elemento que será, posteriormente, comunicado.",
+     "image": "https://eco.imgix.net/uploads/2026/04/cropped-doc2019060526397625acot1933.jpg"
+    },
+    {
+     "title": "Indústria europeia pede à UE que não corte fundos de Defesa",
+     "link": "https://eco.sapo.pt/2026/12/18/industria-europeia-pede-a-ue-que-nao-corte-fundos-para-defesa-e-tecnologia/",
+     "source": "ECO",
+     "time": "2026-12-18T19:18:51Z",
+     "summary": "O apelo consta de uma carta enviada esta sexta-feira aos líderes europeus pelo presidente da associação europeia das indústrias aeroespacial, de segurança e Defesa (ASD) e presidente da sueca Saab.",
+     "image": "https://eco.imgix.net/uploads/2023/01/cropped-40189490-scaled-1.jpg"
+    },
+    {
+     "title": "MP do Porto faz acusação de fraude com fundos europeus",
+     "link": "https://eco.sapo.pt/2026/12/18/mp-do-porto-acusa-quatro-pessoas-e-duas-empresas-de-fraude-com-fundos-europeus/",
+     "source": "ECO",
+     "time": "2026-12-18T19:12:49Z",
+     "summary": "Para comprovar os gastos e suportar os pedidos de reembolso, entre 2016 e 2017, os arguidos terão usado sociedades já constituídas por alguns deles, através das quais criaram um circuito de faturação.",
+     "image": "https://eco.imgix.net/uploads/2023/07/cropped-17462625-scaled-6.jpg"
+    },
+    {
+     "title": "Mais que prazos, importa discutir o impacto do incumprimento",
+     "link": "https://eco.sapo.pt/2026/12/18/mais-importante-do-que-prazos-e-discutir-consequencias-do-incumprimento/",
+     "source": "ECO",
+     "time": "2026-12-18T18:47:55Z",
+     "summary": "A ministra da Justiça defendeu esta sexta-feira que mais importante do que discutir prazos concretos para conclusão de inquéritos é discutir consequências do incumprimento.",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-48280485-scaled-1.jpg"
+    },
+    {
+     "title": "Mistolin atribui 118 bolsas a filhos dos colaboradores",
+     "link": "https://eco.sapo.pt/2026/12/18/mistolin-atribui-118-bolsas-de-merito-a-filhos-dos-colaboradores/",
+     "source": "ECO",
+     "time": "2026-12-18T18:04:35Z",
+     "summary": "A atribuição das bolsas de mérito \"demonstra a importância de reconhecer o esforço dos mais jovens e de valorizar a educação como um investimento\", diz o presidente da empresa.",
+     "image": "https://eco.imgix.net/uploads/2026/12/cropped-bolsameritomstn-2026-37-scaled-1.jpg"
+    },
+    {
+     "title": "Mota-Engil alia-se ao IFC para investir em África",
+     "link": "https://eco.sapo.pt/2026/12/18/mota-engil-alia-se-ao-ifc-para-investir-em-africa/",
+     "source": "ECO",
+     "time": "2026-12-18T17:59:22Z",
+     "summary": "Parceria com o braço privado do Banco Mundial prevê o desenvolvimento e investimento conjunto em projetos em áreas como a energia, transportes, exploração mineira e produção de fertilizantes.",
+     "image": "https://eco.imgix.net/uploads/2023/09/cropped-cropped-mota-engil-sede-porto-scaled-2.jpg"
+    }
+   ]
+  },
+  "tecnologia": {
+   "name": "Tecnologia & Ciência",
+   "items": [
+    {
+     "title": "Burlas online aproveitam a época festiva: saiba como detetar e proteger-se",
+     "link": "https://pplware.sapo.pt/internet/seguranca/burlas-online-aproveitam-a-epoca-festiva-saiba-como-detetar-e-proteger-se/",
+     "source": "Pplware",
+     "time": "2026-12-19T11:00:00Z",
+     "summary": "Um relatório da FortiGuard Labs identificou mais de 24 mil novos domínios relacionados com compras, promoções e entregas, dos quais mais de 4400 foram classificados como maliciosos. A Inteligência Artificial (IA) poderá…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2025/12/compras_online_natal_prendas_presentes-3.jpg"
+    },
+    {
+     "title": "Mascote Vasco do Oceanário foi substituída por IA",
+     "link": "https://observador.pt/2026/12/19/substituicao-da-mascote-vasco-por-personagens-criadas-por-inteligencia-artificial-gera-criticas-oceanario-aponta-reacao-positiva-do-publico/",
+     "source": "Observador",
+     "time": "2026-12-19T10:44:33Z",
+     "summary": "O Oceanário mudou a mascote. O mergulhador Vasco foi substituído por personagens criadas com IA. As críticas já resultaram em petições. Mas o Oceanário diz que a reação do público tem sido positiva.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/09/15090024/40790502.jpg"
+    },
+    {
+     "title": "BYD destrona Porsche no “Inferno Verde”. Denza Z bate Taycan",
+     "link": "https://observador.pt/2026/12/19/byd-destrona-porsche-no-inferno-verde-denza-z-bate-taycan/",
+     "source": "Observador",
+     "time": "2026-12-19T10:38:00Z",
+     "summary": "Os chineses da BYD estão apostados em demonstrar a sua superioridade face aos construtores europeus e decidiram fazê-lo onde dói mais: em casa do inimigo. Porsche Taycan perdeu recorde para o Denza Z.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1920:1079:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19092612/1920px-w-x-1080px-h.jpg"
+    },
+    {
+     "title": "Há mais um documento que pode adicionar à app gov.pt",
+     "link": "https://pplware.sapo.pt/informacao/ha-mais-um-documento-que-pode-adicionar-a-app-gov-pt-4/",
+     "source": "Pplware",
+     "time": "2026-12-19T10:00:00Z",
+     "summary": "A app gov.pt continua a ganhar novas funcionalidades e passa agora a disponibilizar mais um documento oficial em formato digital. Saiba qual o novo documento. O AMIM é um documento que comprova o grau de incapacidade de…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/11/chave-movel-digital-cmd-autenticacao-gov02.jpg"
+    },
+    {
+     "title": "Entrevista no LinkedIn abriu porta ao ataque à 1Password: saiba como aconteceu",
+     "link": "https://pplware.sapo.pt/internet/seguranca/ataque-1password-falsa-entrevista-linkedin/",
+     "source": "Pplware",
+     "time": "2026-12-19T09:00:00Z",
+     "summary": "O ataque à 1Password divulgado no final de novembro não começou numa falha exótica de servidor. Tudo partiu de um golpe clássico de engenharia social que a própria empresa acaba de detalhar: um dos seus programadores…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/12/1password_ataque.jpg"
+    },
+    {
+     "title": "Vendas de elétricos batem recorde na Europa! China trava e ninguém esperava",
+     "link": "https://pplware.sapo.pt/motores/vendas-carros-eletricos-recorde-novembro-2026-europa-china/",
+     "source": "Pplware",
+     "time": "2026-12-19T08:00:00Z",
+     "summary": "Os carros elétricos nunca tinham vendido tanto em 2026 como em novembro. Dados da Benchmark Mineral Intelligence apontam para 2,26 milhões de veículos entregues em todo o mundo, mais 11% face a novembro de 2025 e 8%…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/08/eletrico_carregar00.webp"
+    },
+    {
+     "title": "Bug no Windows 11 para atualizações e Microsoft sugere reinstalar o sistema",
+     "link": "https://pplware.sapo.pt/microsoft/windows/bug-windows-11-erro-0x800f081f-microsoft-sugere-reinstalar-sistema/",
+     "source": "Pplware",
+     "time": "2026-12-19T07:00:00Z",
+     "summary": "Quem tentou instalar as atualizações de dezembro no Windows 11 nos últimos dias pode ter esbarrado num bloqueio teimoso. A transferência decorre sem problemas, a instalação arranca e chega mesmo aos 99% antes de falhar…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2025/11/windows_10_upgrade_ferramenta.jpg"
+    },
+    {
+     "title": "Ciberataques sobem 50% em Portugal e IA agrava risco",
+     "link": "https://observador.pt/2026/12/18/portugal-sofreu-5-797-ciberataques-em-2026-mais-50-do-que-em-2025-ia-facilita-ataques-e-encurta-margem-de-resposta/",
+     "source": "Observador",
+     "time": "2026-12-18T23:41:53Z",
+     "summary": "O CERT.PT registou quase 5.800 incidentes até 14 de dezembro, com ransomware a crescer 41%. Governo aprovou nova estratégia nacional de cibersegurança, que segue para o Parlamento.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/07/13113739/25965409_770x433_acf_cropped.jpg"
+    },
+    {
+     "title": "Residência digital para estrangeiros já está na Gov.pt",
+     "link": "https://observador.pt/2026/12/18/estrangeiros-em-portugal-ja-podem-usar-titulo-de-residencia-digital-na-app-gov-pt/",
+     "source": "Observador",
+     "time": "2026-12-18T23:41:38Z",
+     "summary": "A AIMA anunciou que cidadãos estrangeiros já podem apresentar o título de residência pelo telemóvel. A funcionalidade fica ativa assim que a residência é aprovada, antes do cartão físico chegar.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/12/17065250/41786173.jpg"
+    },
+    {
+     "title": "Cidadãos estrangeiros já podem aceder ao título de residência digital no Gov.pt",
+     "link": "https://www.rtp.pt/noticias/pais/cidadaos-estrangeiros-ja-podem-aceder-ao-titulo-de-residencia-digital-no-govpt_n1786671",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T22:43:19Z",
+     "summary": "Os cidadãos estrangeiros em Portugal podem aceder ao título de residência digital através da aplicação Gov.pt, adiantou hoje a Agência para a Integração, Migrações e Asilo (AIMA).",
+     "image": null
+    },
+    {
+     "title": "Google começa a limitar os resultados de pesquisa. Portugal já foi afetado",
+     "link": "https://pplware.sapo.pt/google/google-limita-resultados-pesquisa-portugal/",
+     "source": "Pplware",
+     "time": "2026-12-18T21:57:55Z",
+     "summary": "A Google está a introduzir uma alteração importante no seu motor de pesquisa, que poderá desagradar aos utilizadores que privilegiam a privacidade. Quem pesquisar sem ter sessão iniciada numa conta Google passa a ter…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/12/google_problemas00.webp"
+    },
+    {
+     "title": "Europa prepara constelação de satélites militares para rivalizar com a SpaceX",
+     "link": "https://pplware.sapo.pt/tutoriais/networking/europa-prepara-constelacao-de-satelites-militares-para-rivalizar-com-a-spacex/",
+     "source": "Pplware",
+     "time": "2026-12-18T21:30:00Z",
+     "summary": "A IRIS², a constelação de satélites com que a União Europeia quer deixar de depender da Starlink, vai ter funcionalidades de segurança de nível militar. A ambição passa por oferecer à Europa uma alternativa ao…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/12/europa_satelites.webp"
+    },
+    {
+     "title": "Spotify já deixa carregar as suas músicas para a nuvem, até nas contas gratuitas",
+     "link": "https://pplware.sapo.pt/multimedia-2/musica/spotify-carregar-musicas-nuvem-ficheiros-locais/",
+     "source": "Pplware",
+     "time": "2026-12-18T20:45:08Z",
+     "summary": "O Spotify resolveu finalmente uma das maiores dores de cabeça de quem usa o serviço há anos. A nova atualização permite carregar músicas, podcasts e gravações pessoais diretamente para a biblioteca e ouvi-los em…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/06/spotify_passwords00.webp"
+    },
+    {
+     "title": "Apple CarPlay já permite colocar agentes de IA do Grok a trabalhar enquanto conduz",
+     "link": "https://pplware.sapo.pt/inteligencia-artificial/apple-carplay-grok-bot-agentes-ia/",
+     "source": "Pplware",
+     "time": "2026-12-18T20:24:30Z",
+     "summary": "A inteligência artificial está a transformar a forma como interagimos com os nossos automóveis. A partir de agora, os utilizadores do Apple CarPlay podem recorrer ao Grok Bot para delegar tarefas, gerir compromissos e…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/12/grok_carplay00.webp"
+    },
+    {
+     "title": "O telemóvel mais vendido de sempre não é um iPhone nem um Samsung",
+     "link": "https://pplware.sapo.pt/smartphones-tablets/o-telemovel-mais-vendido-de-sempre-nao-e-um-iphone-nem-um-samsung/",
+     "source": "Pplware",
+     "time": "2026-12-18T19:30:00Z",
+     "summary": "",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/04/apple-iphone-15-pro-max-vs-samsung-s24-ultra-7317.webp"
+    },
+    {
+     "title": "Airship 2: Kingdoms Ablaze, batalhas aéreas épicas e construção dum império nos céus",
+     "link": "https://pplware.sapo.pt/jogos/airship-2-kingdoms-ablaze-batalhas-aereas-epicas-e-construcao-dum-imperio-nos-ceus/",
+     "source": "Pplware",
+     "time": "2026-12-18T19:00:33Z",
+     "summary": "Os fãs de estratégia, exploração e combates táticos têm um novo jogo para acompanhar. A Revolution Industry, em parceria com a editora Light Up Games, anunciou Airship 2: Kingdoms Ablaze, a sequela de Airship: Kingdoms…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/12/Airship-2-Kingdoms-Ablaze-batalhas-aereas-epicas-e-construcao-dum-imperio-nos-ceus_1158335_691ae.jpg"
+    },
+    {
+     "title": "Instax Pal 2: a câmara de bolso da Fujifilm que faz o seu telemóvel parecer aborrecido",
+     "link": "https://tek.sapo.pt/analises/artigos/instax-pal-2-a-camara-de-bolso-da-fujifilm-que-faz-o-seu-telemovel-parecer-aborrecido/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T18:29:05Z",
+     "summary": "Passou pelas mãos do TEK a Instax Pal 2, a segunda geração da câmara de bolso da Fujifilm, que recupera o ritual de fotografar de forma analógica, com visor ótico, molduras e cem fotografias por rolo. O preço podia ser…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Fujifilm-Instax-Pal-2.jpg"
+    },
+    {
+     "title": "Atlas conclui 98% das tarefas na Hyundai. Então, o que falta para chegar às fábricas?",
+     "link": "https://pplware.sapo.pt/gadgets/hardware/robo-atlas-conclui-98-das-tarefas-na-hyundai-entao-o-que-falta-para-chegar-as-fabricas/",
+     "source": "Pplware",
+     "time": "2026-12-18T18:00:00Z",
+     "summary": "A Boston Dynamics deu mais um passo no desenvolvimento do Atlas para aplicações industriais. Num projeto-piloto realizado nas instalações da Hyundai Motor Group, na Geórgia, nos Estados Unidos, o robô demonstrou…",
+     "image": "https://pplware.sapo.pt/wp-content/uploads/2026/12/atlas-boston-dynamics-robo-1-1.jpg"
+    },
+    {
+     "title": "Criptografia pós-quântica: os primeiros passos têm de ser dados já e a opção não é comprar tecnologia",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/criptografia-pos-quantica-os-primeiros-passos-tem-de-ser-dados-ja-e-a-decisao-nao-e-comprar-tecnologia/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T17:57:26Z",
+     "summary": "O calendário para a mudança dos sistemas para criptografia pós-quântica está a acelerar, com a definição regulatória mas também os alertas recentes. Jaime Cardoso, especialista da Fsas Technologies, defende que as…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/FSAS-Technologies-replica-de-computador-quantico.jpg"
+    },
+    {
+     "title": "Braga lidera lista de municípios mais preparados para a cibersegurança e Santarém fecha tabela num país a duas velocidades",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/braga-lidera-lista-de-municipios-mais-preparados-para-a-ciberseguranca-e-santarem-fecha-tabela-num-pais-a-duas-velocidades/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T17:19:16Z",
+     "summary": "Um estudo aos websites das 308 câmaras municipais revela notas que vão dos 21 aos 98,8 pontos, numa escala até 100. O levantamento indica que a segurança digital das autarquias depende mais da manutenção técnica do que…",
+     "image": "https://cdn.teknoticias.pt/uploads/eb35957c916ce6e85ae9e4ca0a97c0a4555b30a8.jpg"
+    },
+    {
+     "title": "Motorola confirma o seu primeiro smartphone dobrável em formato de “passaporte” para a CES 2027",
+     "link": "https://tek.sapo.pt/mobile/equipamentos/artigos/motorola-confirma-o-seu-primeiro-smartphone-dobravel-em-formato-de-passaporte-a-ces-2027-a-6-de-janeiro/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T16:24:39Z",
+     "summary": "A Motorola confirmou o dia 6 de janeiro, dia do keynote da Lenovo na CES 2027, para apresentar o seu novo dobrável, esperado como Razr Flex 27. O formato “passaporte” chega para rivalizar com o iPhone Duo e o Galaxy Z…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Motorola-Razr-Flex-27_01.jpg"
+    },
+    {
+     "title": "Governo acaba com bolsas para novos doutorandos financiados pela AI² e cria seis programas até 2031",
+     "link": "https://tek.sapo.pt/noticias/ciencia/artigos/governo-acaba-com-bolsas-para-novos-doutorandos-financiados-pela-ai%c2%b2-e-cria-seis-programas-ate-2031/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T15:42:22Z",
+     "summary": "O programa AI² Talento substitui o CEEC e o FCT Tenure e garante contratos de trabalho aos futuros doutorandos financiados pela agência. A estratégia entra agora em auscultação pública e pretende combater a precariedade…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/investigacao-ciencia-@pexels-mikhail-nilov-1024x683.jpg"
+    },
+    {
+     "title": "Smartphones recondicionados custam 58% menos do que na data de lançamento. Nos modelos recentes, nem sempre",
+     "link": "https://tek.sapo.pt/mobile/equipamentos/artigos/smartphones-recondicionados-custam-58-menos-do-que-na-data-de-lancamento-nos-modelos-recentes-nem-sempre/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T14:49:43Z",
+     "summary": "O barómetro da iOutlet compara o preço típico de cada modelo em stock com o preço de lançamento do fabricante. A poupança mediana está nos 58%, mas encolhe até aos 5% no iPhone 17, e os modelos mais procurados têm…",
+     "image": "https://cdn.teknoticias.pt/uploads/6b15dbccdd15dfc30760af303cbcc4a8ba4aa24a.jpg"
+    },
+    {
+     "title": "Transforme a casa num lar inteligente: 10 presentes de Natal que cabem em todas as bolsas",
+     "link": "https://tek.sapo.pt/multimedia/artigos/transforme-a-casa-num-lar-inteligente-10-presentes-de-natal-que-cabem-em-todas-as-bolsas/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T13:12:00Z",
+     "summary": "Automatizar a iluminação, poupar no aquecimento ou delegar a limpeza já não exige obras nem orçamentos elevados. Reunimos 10 propostas que trazem conforto e eficiência a qualquer divisão da casa. The post Transforme a…",
+     "image": null
+    },
+    {
+     "title": "Universidade do Minho inaugura Data Center em Guimarães com investimento de 5,1 milhões",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/universidade-do-minho-inaugura-data-center-em-guimaraes-com-investimento-de-51-milhoes/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T12:26:09Z",
+     "summary": "O Data Centre Ciência e Inovação vai ser vizinho do supercomputador português Deucalion e é hoje inaugurado no pólo de Guimarães da Universidade do Minho. The post Universidade do Minho inaugura Data Center em Guimarães…",
+     "image": null
+    },
+    {
+     "title": "Setor tecnológico português trava as contratações no arranque de 2027. O mundo segue em sentido oposto",
+     "link": "https://tek.sapo.pt/noticias/negocios/artigos/setor-tecnologico-portugues-trava-as-contratacoes-no-arranque-de-2027-o-mundo-segue-em-sentido-oposto/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T11:11:07Z",
+     "summary": "O Experis Tech Talent Outlook projeta mais 3% de criação líquida de emprego na tecnologia portuguesa para o primeiro trimestre de 2027, a terceira mais baixa entre 42 países e territórios. A nível global, o setor…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Escritorio.jpg"
+    },
+    {
+     "title": "LG juntou uma quarta cor à sua Micro RGB AI de 116 polegadas. Esta TV promete as cores mais puras na CES 2027",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/lg-juntou-uma-quarta-cor-a-sua-micro-rgb-ai-de-116-polegadas-esta-tv-promete-as-cores-mais-puras-na-ces-2027/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T10:17:09Z",
+     "summary": "A LG Quad Color Micro RGB AI (MRGB99) chega à CES 2027 com uma retroiluminação de quatro cores que acrescenta o ciano ao RGB, chips 33% mais pequenos e até 130% de cobertura do gamut BT.2020. Preço e data de chegada…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/LG-Quad-Micro-RGB-AI.jpg"
+    },
+    {
+     "title": "O agente de IA da Meta já faz compras por si em Portugal. A DECO avaliou o Muse e deixa alertas à sua utilização",
+     "link": "https://tek.sapo.pt/noticias/internet/artigos/o-agente-de-ia-da-meta-ja-faz-compras-por-si-em-portugal-a-deco-avaliou-o-muse-e-deixa-alertas/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T09:35:38Z",
+     "summary": "O Muse, o agente da Meta, disponível em Portugal desde 7 de dezembro, pode gerir o correio eletrónico, comparar produtos e efetuar compras em nome do utilizador. A DECO identificou as cláusulas que considera contrárias…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Muse-Connector.jpg"
+    },
+    {
+     "title": "O que oferecer a quem já tem tudo? A tecnologia tem a resposta",
+     "link": "https://tek.sapo.pt/multimedia/artigos/o-que-oferecer-a-quem-ja-tem-tudo-a-tecnologia-tem-a-resposta/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T09:00:00Z",
+     "summary": "Quando as ideias tradicionais se esgotam, os gadgets com utilidade concreta ganham destaque na lista de Natal. Descubra sugestões que vão além do habitual para tornar a rotina mais prática ou renovar os momentos de…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Ultrahuman-Ring-Air.jpg"
+    },
+    {
+     "title": "Inteligência artificial: satisfação com o trabalho melhora mas instabilidade continua a preocupar",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/inteligencia-artificial-satisfacao-com-o-trabalho-melhora-mas-instabilidade-continua-a-preocupar/",
+     "source": "SAPO Tek",
+     "time": "2026-12-18T07:21:00Z",
+     "summary": "A inteligência artificial está a mudar a forma como as pessoas trabalham, mas também a maneira como encaram o futuro profissional. Um estudo da HP revela sinais de recuperação da satisfação com o trabalho, com quase…",
+     "image": null
+    },
+    {
+     "title": "Decisão da ANACOM sobre renovação do espectro está suspensa por falta de definição da taxa a aplicar",
+     "link": "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/decisao-da-anacom-sobre-renovacao-do-espectro-esta-suspensa-por-falta-de-definicao-da-taxa-a-aplicar/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T22:48:06Z",
+     "summary": "O Sentido Provável de Decisão da ANACOM foi publicado e esteve em consulta pública, mas a renovação das licenças dos operadores só vai avançar depois do Governo definir a taxa a aplicar, afirmou hoje Sandra Maximiano…",
+     "image": "https://cdn.teknoticias.pt/uploads/4193a79e5324d8ddb0be26caa281df3f6686814d.jpg"
+    },
+    {
+     "title": "Summary: a app de IA que grava a reunião e entrega-lhe as notas feitas",
+     "link": "https://tek.sapo.pt/mobile/apps/artigos/summary-a-app-de-ia-que-grava-a-reuniao-e-entrega-lhe-as-notas-feitas/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T21:36:00Z",
+     "summary": "A Summary é uma app que grava reuniões, aulas e entrevistas, transcreve as conversas com identificação de quem fala e resume tudo com a ajuda da IA. Embora gratuita, exige subscrição para explorar todo o seu potencial…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Gravar-Reuniao.jpg"
+    },
+    {
+     "title": "O melhor guia de prendas para gamers: 10 ideias para todos os orçamentos",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/o-melhor-guia-de-prendas-para-gamers-10-ideias-para-todos-os-orcamentos/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T19:21:00Z",
+     "summary": "Dos ratos ultraleves e teclados mecânicos aos discos SSD para a PlayStation 5, os acessórios certos transformam qualquer sessão de jogo. Conheça 10 escolhas tecnológicas para um Natal mais gamer. The post O melhor guia…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/prendas-natal-setup-gaming.jpg"
+    },
+    {
+     "title": "Contas online antigas continuam a guardar os seus dados? Saiba como as encontrar e apagar",
+     "link": "https://tek.sapo.pt/how-to/artigos/contas-online-antigas-continuam-a-guardar-os-seus-dados-saiba-como-as-encontrar-e-apagar/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T18:12:16Z",
+     "summary": "De lojas onde só comprou uma vez a redes sociais abandonadas, as contas antigas continuam a guardar dados pessoais que são alvo fácil nas fugas alheias. Encontrá-las e apagá-las é mais simples do que parece, do gestor…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Passwords.jpg"
+    },
+    {
+     "title": "RTP, SIC e TVI querem fim da Televisão Digital Terrestre até 2031. Proposta avança com solução alternativa com acesso pela internet",
+     "link": "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/rtp-sic-e-tvi-querem-fim-da-televisao-digital-terrestre-ate-2031-proposta-avanca-com-solucao-alternativa-com-acesso-pela-internet/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T17:58:58Z",
+     "summary": "A proposta das operadoras de TV foi apresentada ao Governo, à ANACOM e à ERC e pretende o início da migração da TDT em 2028, passando as famílias a aceder aos canais de TV através da Internet. A ideia é reduzir os…",
+     "image": "https://cdn.teknoticias.pt/uploads/c4f4320f10f7e81ae70a077bb43ffa66e099c9f9.jpg"
+    },
+    {
+     "title": "Primeiro robô humanoide português foi apresentado na Madeira. Está disponível a partir de 2.250 euros por mês",
+     "link": "https://tek.sapo.pt/noticias/computadores/artigos/primeiro-robo-humanoide-portugues-foi-apresentado-na-madeira-aluga-se-a-partir-de-2-250-euros-por-mes/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T17:13:02Z",
+     "summary": "O robot humanoide W1 foi desenhado e montado em Santa Cruz, na Madeira, pela ARDIA Robotics, que o criou para as tarefas repetitivas nos setores da hotelaria, da saúde e da logística. A comercialização em Portugal tem…",
+     "image": "https://cdn.teknoticias.pt/uploads/2026/12/Ardia-Robotics-Eliano-Marques-Fundador-e-CEO-1.jpg"
+    },
+    {
+     "title": "PJ detém 12 pessoas ligadas a esquema de phishing bancário que gerou prejuízos de 2 milhões",
+     "link": "https://tek.sapo.pt/noticias/internet/artigos/pj-detem-12-pessoas-ligadas-a-esquema-de-phishing-bancario-que-gerou-prejuizos-de-2-milhoes/",
+     "source": "SAPO Tek",
+     "time": "2026-12-17T16:58:23Z",
+     "summary": "A operação BicPhish teve origem na denúncia apresentada pela instituição bancária visada, em setembro de 2025, que usou Google Ads para disseminar um site falso de uma entidade bancária. A PJ trabalhou com a Interpol…",
+     "image": null
+    }
+   ]
+  },
+  "desporto": {
+   "name": "Desporto",
+   "items": [
+    {
+     "title": "Vancouver Whitecaps batem os New England Revolution e sagram-se campeões da MLS pela 1.ª vez na história",
+     "link": "https://www.record.pt/internacional/detalhe/vancouver-whitecaps-batem-os-new-england-revolution-e-sagram-se-campeoes-da-mls-pela-1-vez-na-historia",
+     "source": "Record",
+     "time": "2026-12-19T10:54:43Z",
+     "summary": "Ryan Gauld (ex-Sporting) capitaneou os canadianos rumo a um título inédito",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-10-53-47-2482817.jpg"
+    },
+    {
+     "title": "O desabafo de Enzo Barrenechea: «Não foram semanas fáceis...»",
+     "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-desabafo-de-enzo-barrenechea-nao-foram-semanas-faceis",
+     "source": "Record",
+     "time": "2026-12-19T10:17:00Z",
+     "summary": "Médio argentino \"feliz por voltar a jogar\"",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-10-16-17-2482813-im-639332721960017889.jpg"
+    },
+    {
+     "title": "Família de futebolista brasileira presa na Rússia teme pela vida da atleta: «Está muito cansada e magra»",
+     "link": "https://www.record.pt/futebol/futebol-de-praia/detalhe/familia-de-futebolista-brasileira-presa-na-russia-teme-pela-vida-da-atleta-esta-muito-cansada-e-magra",
+     "source": "Record",
+     "time": "2026-12-19T10:16:49Z",
+     "summary": "Irmã de Letícia Villar denuncia as condições de encarceramento em nova carta enviada a Lula da Silva",
+     "image": "https://cdn.record.pt/images/2026-11/img_1200x721uu2026-11-27-23-44-23-2478040.jpg"
+    },
+    {
+     "title": "Endrick quer sair mas Mourinho não cede: «Se a porta estava fechada, agora ainda mais»",
+     "link": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/endrick-quer-sair-mas-mourinho-nao-cede-se-a-porta-estava-fechada-agora-ainda-mais",
+     "source": "Record",
+     "time": "2026-12-19T09:49:00Z",
+     "summary": "Treinador do Real Madrid reage às declarações do avançado brasileiro, que disse querer sair do clube",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-09-48-20-2482810.jpg"
+    },
+    {
+     "title": "Dani Osvaldo quebra o silêncio sobre o \"enorme susto\" de saúde: «Borrei-me todo»",
+     "link": "https://www.record.pt/internacional/detalhe/dani-osvaldo-quebra-o-silencio-sobre-o-enorme-susto-de-saude-borrei-me-todo",
+     "source": "Record",
+     "time": "2026-12-19T09:23:20Z",
+     "summary": "Antigo avançado do FC Porto garante ainda que não pensa em voltar a fumar",
+     "image": "https://cdn.record.pt/images/2026-09/img_1200x721uu2026-09-27-15-20-36-2464947.jpg"
+    },
+    {
+     "title": "Bernardo Ribeiro e o discurso de Varandas: «Utiliza o Benfica porque não há muita coisa boa para dizer do Sporting»",
+     "link": "https://www.record.pt/multimedia/record-na-hora/detalhe/bernardo-ribeiro-e-o-discurso-de-varandas-utiliza-o-benfica-porque-nao-ha-muita-coisa-boa-para-dizer-do-sporting",
+     "source": "Record",
+     "time": "2026-12-19T09:00:00Z",
+     "summary": "Diretor de Record critica estratégia de comunicação do presidente do Sporting",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-23-00-40-2482776.jpg"
+    },
+    {
+     "title": "Lucas Vázquez fala do \"impressionante\" Mourinho e da falta de títulos de Mbappé: «Futebol não é matemática»",
+     "link": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/lucas-vazquez-fala-do-impressionante-mourinho-eda-falta-de-titulos-de-mbappe-futebol-nao-e-matematica",
+     "source": "Record",
+     "time": "2026-12-19T08:56:04Z",
+     "summary": "Lateral-direito coloca o Real Madrid como favorito à conquista da Liga dos Campeões",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-08-55-22-2482808.jpg"
+    },
+    {
+     "title": "Lucas Vázquez recorda o polémico tweet antes do Euro'2024: «Ao longo da vida cometemos erros...»",
+     "link": "https://www.record.pt/internacional/paises/espanha/detalhe/lucas-vazquez-recorda-o-polemico-tweet-antes-do-euro-2024-ao-longo-da-vida-cometemos-erros",
+     "source": "Record",
+     "time": "2026-12-19T08:33:00Z",
+     "summary": "Lateral-direito recorda quando ficou de fora da convocatória de Espanha e falhou o torneio",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-08-31-54-2482805.jpg"
+    },
+    {
+     "title": "Proteção especial para Luis Suárez de olho no dérbi: capitão está à 'bica' de falhar ida à Luz",
+     "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/protecao-especial-para-luis-suarez-de-olho-no-derbi-capitao-esta-a-bica-de-falhar-ida-a-luz",
+     "source": "Record",
+     "time": "2026-12-19T08:19:00Z",
+     "summary": "Atacante colombiano também precisou de ser gerido a nível físico diante do Atlético",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-20-16-01-2482746-im-639332217786031601.jpg"
+    },
+    {
+     "title": "Da 5.ª divisão a defrontar Ronaldo na Arábia: Julien Domingues tem raízes lusas e sonha com a Seleção",
+     "link": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/da-5-divisao-a-defrontar-ronaldo-na-arabia-julien-domingues-tem-raizes-lusas-e-sonha-com-a-selecao",
+     "source": "Record",
+     "time": "2026-12-19T08:01:00Z",
+     "summary": "Avançado luso-francês, de 30 anos, joga na Arábia Saudita pelo Al Kholood e é um dos goleadores do campeonato saudita",
+     "image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-20-13-25-2482745.jpg"
+    },
+    {
+     "title": "FPF paga prémios ao staff apesar dos maus resultados",
+     "link": "https://observador.pt/2026/12/18/fpf-regulariza-premios-do-mundial-ao-staff-apesar-dos-resultados-muito-aquem-das-expectativas/",
+     "source": "Observador",
+     "time": "2026-12-18T23:38:40Z",
+     "summary": "Federação de Proença revelou que vai pagar prémios devidos ao staff da Selecção Nacional pelo Mundial de 2026, no mesmo dia em que o histórico fisioterapeuta António Gaspar anunciou a sua saída.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:99/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/08083533/47427402.jpg"
+    },
+    {
+     "title": "Díaz rompe jejum e Bayern pressiona Dortmund",
+     "link": "https://observador.pt/2026/12/18/luis-diaz-rompe-jejum-de-dois-meses-e-bayern-munique-pressiona-dortmund-na-lideranca-da-bundesliga/",
+     "source": "Observador",
+     "time": "2026-12-18T23:17:32Z",
+     "summary": "O clube bicampeão venceu por 2-0 frente ao Werder Bremen. Bayern sobe provisoriamente ao 2.º lugar da Bundesliga, ficando apenas a um ponto do Borussia Dortmund, líder da tabela.",
+     "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:62/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18220630/48320419.jpg"
+    },
+    {
+     "title": "Bayern Munique vence Werder Bremen e regressa aos triunfos",
+     "link": "https://www.rtp.pt/noticias/futebol-internacional/bayern-munique-vence-werder-bremen-e-regressa-aos-triunfos_d1786663",
+     "source": "RTP Notícias",
+     "time": "2026-12-18T21:36:04Z",
+     "summary": "O FC Bayern Munique despediu-se da competição em 2026 com um triunfo sólido por 2-0 na receção ao Werder Bremen, esta sexta-feira, na Allianz Arena, em partida referente à 14.ª jornada da Bundesliga.",
+     "image": "https://cdn-images.rtp.pt/icm/noticias/images/c4/c445ddc90853e389cd2082ddfdbaf9fa.jpg?w=800&q=50&auto=format"
+    }
+   ]
+  }
+ },
+ "feeds": [
+  {
+   "source": "RTP Notícias",
+   "url": "https://www.rtp.pt/noticias/rss",
+   "ok": true,
+   "entries": 50,
+   "kept": 34,
+   "with_image": 38
+  },
+  {
+   "source": "Observador",
+   "url": "https://observador.pt/feed/",
+   "ok": true,
+   "entries": 51,
+   "kept": 16,
+   "with_image": 51
+  },
+  {
+   "source": "SIC Notícias",
+   "url": "http://feeds.feedburner.com/sicnoticias-ultimas",
+   "ok": true,
+   "entries": 10,
+   "kept": 8,
+   "with_image": 0
+  },
+  {
+   "source": "CNN Portugal",
+   "url": "https://cnnportugal.iol.pt/rss",
+   "ok": true,
+   "entries": 50,
+   "kept": 18,
+   "with_image": 0
+  },
+  {
+   "source": "SAPO 24",
+   "url": "https://24.sapo.pt/rss",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "ECO",
+   "url": "https://eco.sapo.pt/feed/",
+   "ok": true,
+   "entries": 22,
+   "kept": 18,
+   "with_image": 22
+  },
+  {
+   "source": "O Jornal Económico",
+   "url": "https://jornaleconomico.sapo.pt/feed",
+   "ok": true,
+   "entries": 10,
+   "kept": 10,
+   "with_image": 10
+  },
+  {
+   "source": "Pplware",
+   "url": "https://pplware.sapo.pt/feed/",
+   "ok": true,
+   "entries": 12,
+   "kept": 12,
+   "with_image": 0
+  },
+  {
+   "source": "SAPO Tek",
+   "url": "https://tek.sapo.pt/rss",
+   "ok": true,
+   "entries": 24,
+   "kept": 20,
+   "with_image": 0
+  },
+  {
+   "source": "Record",
+   "url": "https://www.record.pt/rss",
+   "ok": true,
+   "entries": 20,
+   "kept": 10,
+   "with_image": 20
+  },
+  {
+   "source": "A Mensagem de Lisboa",
+   "url": "https://amensagem.pt/feed/",
+   "ok": true,
+   "entries": 10,
+   "kept": 4,
+   "with_image": 10
+  },
+  {
+   "source": "Lisboa Para Pessoas",
+   "url": "https://lisboaparapessoas.pt/feed/",
+   "ok": true,
+   "entries": 10,
+   "kept": 4,
+   "with_image": 10
+  },
+  {
+   "source": "Almadense",
+   "url": "https://www.almadense.pt/feed/",
+   "ok": true,
+   "entries": 10,
+   "kept": 9,
+   "with_image": 2
+  },
+  {
+   "source": "O Setubalense",
+   "url": "https://osetubalense.com/feed/",
+   "ok": true,
+   "entries": 6,
+   "kept": 4,
+   "with_image": 0
+  }
+ ],
+ "og": {
+  "https://cnnportugal.iol.pt/despiste-de-pesado/a1/despiste-de-pesado-corta-a1-em-vila-franca-de-xira-condutor-acusou-taxa-de-alcool-de-2-76-g-l/20261218/6b25c0ef0cf2c0fc744ba4ae": "https://img.iol.pt/preset/668eba8bd34e04989222fe5e/og/cnn",
+  "https://www.rtp.pt/noticias/economia/jornalista-da-cmtv-detido-pela-pj-enquanto-realizava-cobertura-a-assalto-em-cascais_n1786668": "",
+  "https://osetubalense.com/ultimas/ardina-por-um-dia-termina-em-setubal-depois-de-afirmacao-plena-em-alcochete/": "",
+  "https://osetubalense.com/local/setubal/lions-clube-de-setubal-apoia-familias-carenciadas/": "",
+  "https://osetubalense.com/local/setubal/ana-clara-birrento-reeleita-a-provedora-da-santa-casa-de-azeitao/": "",
+  "https://osetubalense.com/local/setubal/regresso-de-maria-das-dores-meira-apontado-para-janeiro-do-proximo-ano/": "",
+  "https://almadense.pt/cidade/mercado-de-natal-traz-espirito-festivo-a-praca-da-liberdade-na-costa-da-caparica/": "https://almadense.pt/wp-content/uploads/2026/12/feira-natal.jpg",
+  "https://almadense.pt/politica/almada-fixa-imi-em-035-para-2027/": "https://almadense.pt/wp-content/uploads/2019/07/PraçaMFA.jpg",
+  "https://almadense.pt/cultura/cine-incrivel-recebe-concerto-de-tributo-aos-led-zeppelin/": "https://almadense.pt/wp-content/uploads/2023/08/cine-incrivel.jpeg",
+  "https://almadense.pt/cidade/futuro-do-ginjal-em-debate-esta-sexta-feira-em-cacilhas/": "https://almadense.pt/wp-content/uploads/2026/08/020_ginjal-11-scaled.jpg",
+  "https://almadense.pt/mobilidade/passe-navegante-mantem-preco-em-2027/": "https://almadense.pt/wp-content/uploads/2026/12/autocarro-carris.jpg",
+  "https://almadense.pt/cidade/feijo-recebe-mercadinho-de-natal-de-18-a-20-de-dezembro/": "https://almadense.pt/wp-content/uploads/2024/12/unnamed-22.jpg",
+  "https://almadense.pt/cidade/almada-abre-candidaturas-a-apoios-de-5-mil-euros-para-casas-afetadas-pelo-ruido-dos-avioes/": "https://almadense.pt/wp-content/uploads/2026/01/aviao-almada.jpg",
+  "https://almadense.pt/mobilidade/projeto-de-dois-anos-quer-tornar-a-carris-metropolitana-mais-inclusiva/": "https://almadense.pt/wp-content/uploads/2024/07/carris-cova.jpg",
+  "https://cnnportugal.iol.pt/envelhecimento-saudavel/bem-estar/quer-ter-ossos-mais-fortes-a-medida-que-envelhece-ha-tres-exercicios-que-deve-comecar-a-fazer/20261219/6b213d67d34e442fdd39f378": "https://img.iol.pt/preset/6b214358d34e442fdd39f380/og/cnn",
+  "https://cnnportugal.iol.pt/viseu/marzovelos/homem-de-26-anos-mata-namorada-a-facada-em-viseu-suspeito-ja-tinha-processo-por-violencia-domestica/20261219/6b26607c0cf29f111c0f7650": "https://img.iol.pt/preset/67fe4a40d34e3f0bae9cf45e/og/cnn",
+  "https://cnnportugal.iol.pt/gnr/benavente/gnr-deteve-tres-estrangeiros-e-desmantelou-rede-de-apoio-ao-narcotrafico/20261219/6b265f5b0cf29f111c0f764f": "https://img.iol.pt/preset/6282a0f60cf2ea4f0a4aa83c/og/cnn",
+  "https://cnnportugal.iol.pt/deepmind/google/um-investigador-principal-deixa-a-google-e-alerta-para-o-risco-de-um-chernobyl-da-ia/20261219/6b265d280cf29f111c0f764c": "https://img.iol.pt/preset/644849730cf2c84d7fd31f4f/og/cnn",
+  "https://sicnoticias.pt/especiais/mundo-dos-animais/2026-12-19-menos-de-40-lobos-ibericos-a-sul-do-douro-enfrentam-isolamento-genetico-35b64ff5": "",
+  "https://sicnoticias.pt/pais/2026-12-19-quatro-mortos-no-primeiro-dia-da-campanha-de-seguranca-rodoviaria-natal-e-ano-novo-0494a061": "",
+  "https://cnnportugal.iol.pt/trofa/gnr-detido/homem-detido-na-trofa-por-ameacar-mae-e-dois-irmaos/20261219/6b265b2d0cf2c0fc744ba4d7": "https://img.iol.pt/preset/63ab2f500cf255d6e142d888/og/cnn",
+  "https://sicnoticias.pt/pais/2026-12-19-homem-detido-por-violencia-domestica-e-trafico-de-droga-na-trofa-aad3527b": "",
+  "https://sicnoticias.pt/pais/2026-12-19-incendio-em-apartamento-de-castelo-branco-provoca-quatro-desalojados-e-sete-feridos-ligeiros-5d12aed8": "",
+  "https://sicnoticias.pt/pais/2026-12-19-video-duas-pessoas-morreram-e-12-ficaram-feridas-em-choque-em-cadeia-na-a1-b40b69e4": "",
+  "https://cnnportugal.iol.pt/conselho-de-seguranca-onu/secretario-geral-interino/conselho-de-seguranca-avanca-para-eleicao-de-secretario-geral-interino-da-onu/20261218/6b25be0a0cf2c0fc744ba4ab": "https://img.iol.pt/preset/6b245a510cf22114c912b79b/og/cnn",
+  "https://cnnportugal.iol.pt/donald-trump/cuba/trump-acha-que-vai-acontecer-algo-muito-dramatico-e-positivo-em-cuba-no-prazo-de-dois-anos/20261218/6b25ace40cf2c0fc744ba494": "https://img.iol.pt/preset/6b16c62d0cf29f111c0f6106/og/cnn",
+  "https://www.rtp.pt/noticias/mundo/moscovo-rejeita-ligacao-russa-na-explosao-mortal-em-fabrica-de-armamento-na-servia_n1786650": "",
+  "https://www.rtp.pt/noticias/cultura/governo-comparticipa-compra-da-casa-de-lourdes-castro-na-madeira-com-300-mil-euros_n1786645": "",
+  "https://www.rtp.pt/noticias/economia/cgd-quer-reforcar-investimento-em-cabo-verde-e-destaca-potencial-economico-do-arquipelago_n1786610": "",
+  "https://www.rtp.pt/noticias/economia/assembleia-municipal-de-coimbra-aprova-orcamento-de-230-milhoes-de-euros-para-2027_n1786644": "",
+  "https://www.rtp.pt/noticias/economia/huf-cria-nova-unidade-em-tondela-com-investimento-de-seis-milhoes-de-euros_n1786621": "",
+  "https://www.rtp.pt/noticias/economia/oposicao-sao-tomense-quer-auditoria-a-receitas-do-programa-cidadania-por-investimento_n1786618": "",
+  "https://pplware.sapo.pt/internet/seguranca/burlas-online-aproveitam-a-epoca-festiva-saiba-como-detetar-e-proteger-se/": "https://pplware.sapo.pt/wp-content/uploads/2025/12/compras_online_natal_prendas_presentes-3.jpg",
+  "https://pplware.sapo.pt/informacao/ha-mais-um-documento-que-pode-adicionar-a-app-gov-pt-4/": "https://pplware.sapo.pt/wp-content/uploads/2026/11/chave-movel-digital-cmd-autenticacao-gov02.jpg",
+  "https://pplware.sapo.pt/internet/seguranca/ataque-1password-falsa-entrevista-linkedin/": "https://pplware.sapo.pt/wp-content/uploads/2026/12/1password_ataque.jpg",
+  "https://pplware.sapo.pt/motores/vendas-carros-eletricos-recorde-novembro-2026-europa-china/": "https://pplware.sapo.pt/wp-content/uploads/2026/08/eletrico_carregar00.webp",
+  "https://pplware.sapo.pt/microsoft/windows/bug-windows-11-erro-0x800f081f-microsoft-sugere-reinstalar-sistema/": "https://pplware.sapo.pt/wp-content/uploads/2025/11/windows_10_upgrade_ferramenta.jpg",
+  "https://www.rtp.pt/noticias/pais/cidadaos-estrangeiros-ja-podem-aceder-ao-titulo-de-residencia-digital-no-govpt_n1786671": "",
+  "https://pplware.sapo.pt/google/google-limita-resultados-pesquisa-portugal/": "https://pplware.sapo.pt/wp-content/uploads/2026/12/google_problemas00.webp",
+  "https://pplware.sapo.pt/tutoriais/networking/europa-prepara-constelacao-de-satelites-militares-para-rivalizar-com-a-spacex/": "https://pplware.sapo.pt/wp-content/uploads/2026/12/europa_satelites.webp",
+  "https://pplware.sapo.pt/multimedia-2/musica/spotify-carregar-musicas-nuvem-ficheiros-locais/": "https://pplware.sapo.pt/wp-content/uploads/2026/06/spotify_passwords00.webp",
+  "https://pplware.sapo.pt/inteligencia-artificial/apple-carplay-grok-bot-agentes-ia/": "https://pplware.sapo.pt/wp-content/uploads/2026/12/grok_carplay00.webp",
+  "https://pplware.sapo.pt/smartphones-tablets/o-telemovel-mais-vendido-de-sempre-nao-e-um-iphone-nem-um-samsung/": "https://pplware.sapo.pt/wp-content/uploads/2026/04/apple-iphone-15-pro-max-vs-samsung-s24-ultra-7317.webp",
+  "https://pplware.sapo.pt/jogos/airship-2-kingdoms-ablaze-batalhas-aereas-epicas-e-construcao-dum-imperio-nos-ceus/": "https://pplware.sapo.pt/wp-content/uploads/2026/12/Airship-2-Kingdoms-Ablaze-batalhas-aereas-epicas-e-construcao-dum-imperio-nos-ceus_1158335_691ae.jpg",
+  "https://tek.sapo.pt/analises/artigos/instax-pal-2-a-camara-de-bolso-da-fujifilm-que-faz-o-seu-telemovel-parecer-aborrecido/": "https://cdn.teknoticias.pt/uploads/2026/12/Fujifilm-Instax-Pal-2.jpg",
+  "https://pplware.sapo.pt/gadgets/hardware/robo-atlas-conclui-98-das-tarefas-na-hyundai-entao-o-que-falta-para-chegar-as-fabricas/": "https://pplware.sapo.pt/wp-content/uploads/2026/12/atlas-boston-dynamics-robo-1-1.jpg",
+  "https://tek.sapo.pt/noticias/computadores/artigos/criptografia-pos-quantica-os-primeiros-passos-tem-de-ser-dados-ja-e-a-decisao-nao-e-comprar-tecnologia/": "https://cdn.teknoticias.pt/uploads/2026/12/FSAS-Technologies-replica-de-computador-quantico.jpg",
+  "https://tek.sapo.pt/noticias/computadores/artigos/braga-lidera-lista-de-municipios-mais-preparados-para-a-ciberseguranca-e-santarem-fecha-tabela-num-pais-a-duas-velocidades/": "https://cdn.teknoticias.pt/uploads/eb35957c916ce6e85ae9e4ca0a97c0a4555b30a8.jpg",
+  "https://tek.sapo.pt/mobile/equipamentos/artigos/motorola-confirma-o-seu-primeiro-smartphone-dobravel-em-formato-de-passaporte-a-ces-2027-a-6-de-janeiro/": "https://cdn.teknoticias.pt/uploads/2026/12/Motorola-Razr-Flex-27_01.jpg",
+  "https://tek.sapo.pt/noticias/ciencia/artigos/governo-acaba-com-bolsas-para-novos-doutorandos-financiados-pela-ai%c2%b2-e-cria-seis-programas-ate-2031/": "https://cdn.teknoticias.pt/uploads/2026/12/investigacao-ciencia-@pexels-mikhail-nilov-1024x683.jpg",
+  "https://tek.sapo.pt/mobile/equipamentos/artigos/smartphones-recondicionados-custam-58-menos-do-que-na-data-de-lancamento-nos-modelos-recentes-nem-sempre/": "https://cdn.teknoticias.pt/uploads/6b15dbccdd15dfc30760af303cbcc4a8ba4aa24a.jpg",
+  "https://tek.sapo.pt/noticias/negocios/artigos/setor-tecnologico-portugues-trava-as-contratacoes-no-arranque-de-2027-o-mundo-segue-em-sentido-oposto/": "https://cdn.teknoticias.pt/uploads/2026/12/Escritorio.jpg",
+  "https://tek.sapo.pt/noticias/computadores/artigos/lg-juntou-uma-quarta-cor-a-sua-micro-rgb-ai-de-116-polegadas-esta-tv-promete-as-cores-mais-puras-na-ces-2027/": "https://cdn.teknoticias.pt/uploads/2026/12/LG-Quad-Micro-RGB-AI.jpg",
+  "https://tek.sapo.pt/noticias/internet/artigos/o-agente-de-ia-da-meta-ja-faz-compras-por-si-em-portugal-a-deco-avaliou-o-muse-e-deixa-alertas/": "https://cdn.teknoticias.pt/uploads/2026/12/Muse-Connector.jpg",
+  "https://tek.sapo.pt/multimedia/artigos/o-que-oferecer-a-quem-ja-tem-tudo-a-tecnologia-tem-a-resposta/": "https://cdn.teknoticias.pt/uploads/2026/12/Ultrahuman-Ring-Air.jpg",
+  "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/decisao-da-anacom-sobre-renovacao-do-espectro-esta-suspensa-por-falta-de-definicao-da-taxa-a-aplicar/": "https://cdn.teknoticias.pt/uploads/4193a79e5324d8ddb0be26caa281df3f6686814d.jpg",
+  "https://tek.sapo.pt/mobile/apps/artigos/summary-a-app-de-ia-que-grava-a-reuniao-e-entrega-lhe-as-notas-feitas/": "https://cdn.teknoticias.pt/uploads/2026/12/Gravar-Reuniao.jpg",
+  "https://tek.sapo.pt/noticias/computadores/artigos/o-melhor-guia-de-prendas-para-gamers-10-ideias-para-todos-os-orcamentos/": "https://cdn.teknoticias.pt/uploads/2026/12/prendas-natal-setup-gaming.jpg",
+  "https://tek.sapo.pt/how-to/artigos/contas-online-antigas-continuam-a-guardar-os-seus-dados-saiba-como-as-encontrar-e-apagar/": "https://cdn.teknoticias.pt/uploads/2026/12/Passwords.jpg",
+  "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/rtp-sic-e-tvi-querem-fim-da-televisao-digital-terrestre-ate-2031-proposta-avanca-com-solucao-alternativa-com-acesso-pela-internet/": "https://cdn.teknoticias.pt/uploads/c4f4320f10f7e81ae70a077bb43ffa66e099c9f9.jpg",
+  "https://tek.sapo.pt/noticias/computadores/artigos/primeiro-robo-humanoide-portugues-foi-apresentado-na-madeira-aluga-se-a-partir-de-2-250-euros-por-mes/": "https://cdn.teknoticias.pt/uploads/2026/12/Ardia-Robotics-Eliano-Marques-Fundador-e-CEO-1.jpg",
+  "https://www.record.pt/internacional/detalhe/vancouver-whitecaps-batem-os-new-england-revolution-e-sagram-se-campeoes-da-mls-pela-1-vez-na-historia": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-10-53-47-2482817.jpg",
+  "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-desabafo-de-enzo-barrenechea-nao-foram-semanas-faceis": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-10-16-17-2482813-im-639332721960017889.jpg",
+  "https://www.record.pt/futebol/futebol-de-praia/detalhe/familia-de-futebolista-brasileira-presa-na-russia-teme-pela-vida-da-atleta-esta-muito-cansada-e-magra": "https://cdn.record.pt/images/2026-11/img_1200x721uu2026-11-27-23-44-23-2478040.jpg",
+  "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/endrick-quer-sair-mas-mourinho-nao-cede-se-a-porta-estava-fechada-agora-ainda-mais": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-09-48-20-2482810.jpg",
+  "https://www.record.pt/internacional/detalhe/dani-osvaldo-quebra-o-silencio-sobre-o-enorme-susto-de-saude-borrei-me-todo": "https://cdn.record.pt/images/2026-09/img_1200x721uu2026-09-27-15-20-36-2464947.jpg",
+  "https://www.record.pt/multimedia/record-na-hora/detalhe/bernardo-ribeiro-e-o-discurso-de-varandas-utiliza-o-benfica-porque-nao-ha-muita-coisa-boa-para-dizer-do-sporting": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-23-00-40-2482776.jpg",
+  "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/lucas-vazquez-fala-do-impressionante-mourinho-eda-falta-de-titulos-de-mbappe-futebol-nao-e-matematica": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-08-55-22-2482808.jpg",
+  "https://www.record.pt/internacional/paises/espanha/detalhe/lucas-vazquez-recorda-o-polemico-tweet-antes-do-euro-2024-ao-longo-da-vida-cometemos-erros": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-19-08-31-54-2482805.jpg",
+  "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/protecao-especial-para-luis-suarez-de-olho-no-derbi-capitao-esta-a-bica-de-falhar-ida-a-luz": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-20-16-01-2482746-im-639332217786031601.jpg",
+  "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/da-5-divisao-a-defrontar-ronaldo-na-arabia-julien-domingues-tem-raizes-lusas-e-sonha-com-a-selecao": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-20-13-25-2482745.jpg"
+ },
+ "weather": {
+  "updated": "2026-12-19T11:04:05Z",
+  "places": {
+   "lisboa": {
+    "id": 1110600,
+    "name": "Lisboa",
+    "area": "LSB",
+    "days": [
+     {
+      "date": "2026-12-19",
+      "min": 11,
+      "max": 17,
+      "type": 7,
+      "rain": 100,
+      "uv": 1.5,
+      "wind": "W"
+     },
+     {
+      "date": "2026-12-20",
+      "min": 11,
+      "max": 15,
+      "type": 7,
+      "rain": 88,
+      "uv": 1.5,
+      "wind": "NW"
+     },
+     {
+      "date": "2026-12-21",
+      "min": 10,
+      "max": 15,
+      "type": 7,
+      "rain": 53,
+      "uv": 1.4,
+      "wind": "NW"
+     },
+     {
+      "date": "2026-12-22",
+      "min": 12,
+      "max": 17,
+      "type": 7,
+      "rain": 92,
+      "uv": 1.3,
+      "wind": "NW"
+     },
+     {
+      "date": "2026-12-23",
+      "min": 10,
+      "max": 16,
+      "type": 2,
+      "rain": 0,
+      "uv": null,
+      "wind": "N"
+     },
+     {
+      "date": "2026-12-24",
+      "min": 9,
+      "max": 17,
+      "type": 2,
+      "rain": 0,
+      "uv": null,
+      "wind": "NE"
+     },
+     {
+      "date": "2026-12-25",
+      "min": 8,
+      "max": 16,
+      "type": 2,
+      "rain": 0,
+      "uv": null,
+      "wind": "NE"
+     }
+    ],
+    "hours": [
+     {
+      "t": "2026-12-19T11:00:00Z",
+      "temp": 17,
+      "feels": 14,
+      "type": 7,
+      "rain": null,
+      "wind": 23,
+      "dir": "W",
+      "hum": 76
+     },
+     {
+      "t": "2026-12-19T12:00:00Z",
+      "temp": 16,
+      "feels": 14,
+      "type": 7,
+      "rain": 71,
+      "wind": 25,
+      "dir": "W",
+      "hum": 72
+     },
+     {
+      "t": "2026-12-19T13:00:00Z",
+      "temp": 16,
+      "feels": 13,
+      "type": 7,
+      "rain": null,
+      "wind": 27,
+      "dir": "W",
+      "hum": 74
+     },
+     {
+      "t": "2026-12-19T14:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 7,
+      "rain": null,
+      "wind": 27,
+      "dir": "W",
+      "hum": 78
+     },
+     {
+      "t": "2026-12-19T15:00:00Z",
+      "temp": 14,
+      "feels": 11,
+      "type": 10,
+      "rain": 100,
+      "wind": 30,
+      "dir": "NW",
+      "hum": 67
+     },
+     {
+      "t": "2026-12-19T16:00:00Z",
+      "temp": 13,
+      "feels": 10,
+      "type": 7,
+      "rain": null,
+      "wind": 30,
+      "dir": "NW",
+      "hum": 68
+     },
+     {
+      "t": "2026-12-19T17:00:00Z",
+      "temp": 13,
+      "feels": 10,
+      "type": 7,
+      "rain": null,
+      "wind": 26,
+      "dir": "NW",
+      "hum": 73
+     },
+     {
+      "t": "2026-12-19T18:00:00Z",
+      "temp": 12,
+      "feels": 9,
+      "type": 7,
+      "rain": 100,
+      "wind": 25,
+      "dir": "NW",
+      "hum": 73
+     },
+     {
+      "t": "2026-12-19T19:00:00Z",
+      "temp": 12,
+      "feels": 9,
+      "type": 7,
+      "rain": null,
+      "wind": 21,
+      "dir": "NW",
+      "hum": 72
+     },
+     {
+      "t": "2026-12-19T20:00:00Z",
+      "temp": 11,
+      "feels": 9,
+      "type": 7,
+      "rain": null,
+      "wind": 22,
+      "dir": "NW",
+      "hum": 77
+     },
+     {
+      "t": "2026-12-19T21:00:00Z",
+      "temp": 11,
+      "feels": 9,
+      "type": 7,
+      "rain": 96,
+      "wind": 22,
+      "dir": "NW",
+      "hum": 77
+     },
+     {
+      "t": "2026-12-19T22:00:00Z",
+      "temp": 12,
+      "feels": 9,
+      "type": 7,
+      "rain": null,
+      "wind": 23,
+      "dir": "NW",
+      "hum": 78
+     },
+     {
+      "t": "2026-12-19T23:00:00Z",
+      "temp": 11,
+      "feels": 9,
+      "type": 7,
+      "rain": null,
+      "wind": 19,
+      "dir": "NW",
+      "hum": 81
+     },
+     {
+      "t": "2026-12-20T00:00:00Z",
+      "temp": 11,
+      "feels": 9,
+      "type": 7,
+      "rain": 96,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 76
+     },
+     {
+      "t": "2026-12-20T01:00:00Z",
+      "temp": 12,
+      "feels": 10,
+      "type": 7,
+      "rain": null,
+      "wind": 19,
+      "dir": "NW",
+      "hum": 73
+     },
+     {
+      "t": "2026-12-20T02:00:00Z",
+      "temp": 12,
+      "feels": 10,
+      "type": 7,
+      "rain": null,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 65
+     },
+     {
+      "t": "2026-12-20T03:00:00Z",
+      "temp": 12,
+      "feels": 9,
+      "type": 7,
+      "rain": 92,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 66
+     },
+     {
+      "t": "2026-12-20T04:00:00Z",
+      "temp": 12,
+      "feels": 9,
+      "type": 7,
+      "rain": null,
+      "wind": 23,
+      "dir": "NW",
+      "hum": 68
+     },
+     {
+      "t": "2026-12-20T05:00:00Z",
+      "temp": 12,
+      "feels": 9,
+      "type": 7,
+      "rain": null,
+      "wind": 24,
+      "dir": "NW",
+      "hum": 67
+     },
+     {
+      "t": "2026-12-20T06:00:00Z",
+      "temp": 12,
+      "feels": 10,
+      "type": 7,
+      "rain": 59,
+      "wind": 26,
+      "dir": "NW",
+      "hum": 62
+     },
+     {
+      "t": "2026-12-20T07:00:00Z",
+      "temp": 13,
+      "feels": 10,
+      "type": 3,
+      "rain": null,
+      "wind": 24,
+      "dir": "NW",
+      "hum": 60
+     },
+     {
+      "t": "2026-12-20T08:00:00Z",
+      "temp": 13,
+      "feels": 10,
+      "type": 2,
+      "rain": null,
+      "wind": 23,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T09:00:00Z",
+      "temp": 14,
+      "feels": 11,
+      "type": 2,
+      "rain": 8,
+      "wind": 22,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T10:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": null,
+      "wind": 25,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T11:00:00Z",
+      "temp": 15,
+      "feels": 12,
+      "type": 4,
+      "rain": null,
+      "wind": 24,
+      "dir": "NW",
+      "hum": 59
+     },
+     {
+      "t": "2026-12-20T12:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": 0,
+      "wind": 27,
+      "dir": "NW",
+      "hum": 60
+     },
+     {
+      "t": "2026-12-20T13:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": null,
+      "wind": 27,
+      "dir": "NW",
+      "hum": 62
+     },
+     {
+      "t": "2026-12-20T14:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": null,
+      "wind": 24,
+      "dir": "NW",
+      "hum": 64
+     },
+     {
+      "t": "2026-12-20T15:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": 2,
+      "wind": 23,
+      "dir": "N",
+      "hum": 63
+     },
+     {
+      "t": "2026-12-20T16:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": null,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T17:00:00Z",
+      "temp": 13,
+      "feels": 12,
+      "type": 2,
+      "rain": null,
+      "wind": 18,
+      "dir": "NW",
+      "hum": 64
+     },
+     {
+      "t": "2026-12-20T18:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 3,
+      "rain": 0,
+      "wind": 17,
+      "dir": "NW",
+      "hum": 65
+     },
+     {
+      "t": "2026-12-20T19:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 3,
+      "rain": null,
+      "wind": 17,
+      "dir": "NW",
+      "hum": 66
+     },
+     {
+      "t": "2026-12-20T20:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 2,
+      "rain": null,
+      "wind": 14,
+      "dir": "NW",
+      "hum": 68
+     },
+     {
+      "t": "2026-12-20T21:00:00Z",
+      "temp": 12,
+      "feels": 11,
+      "type": 2,
+      "rain": 0,
+      "wind": 13,
+      "dir": "NW",
+      "hum": 72
+     },
+     {
+      "t": "2026-12-20T22:00:00Z",
+      "temp": 12,
+      "feels": 10,
+      "type": 2,
+      "rain": null,
+      "wind": 14,
+      "dir": "NW",
+      "hum": 75
+     }
+    ]
+   },
+   "almada": {
+    "id": 1150300,
+    "name": "Almada",
+    "area": "STB",
+    "days": [
+     {
+      "date": "2026-12-19",
+      "min": 12,
+      "max": 18,
+      "type": 7,
+      "rain": 100,
+      "uv": 1.5,
+      "wind": "W"
+     },
+     {
+      "date": "2026-12-20",
+      "min": 11,
+      "max": 16,
+      "type": 2,
+      "rain": 55,
+      "uv": 1.6,
+      "wind": "NW"
+     },
+     {
+      "date": "2026-12-21",
+      "min": 10,
+      "max": 16,
+      "type": 3,
+      "rain": 10,
+      "uv": 1.4,
+      "wind": "NW"
+     },
+     {
+      "date": "2026-12-22",
+      "min": 12,
+      "max": 18,
+      "type": 3,
+      "rain": 20,
+      "uv": 1.3,
+      "wind": "NW"
+     },
+     {
+      "date": "2026-12-23",
+      "min": 10,
+      "max": 17,
+      "type": 2,
+      "rain": 0,
+      "uv": null,
+      "wind": "NE"
+     },
+     {
+      "date": "2026-12-24",
+      "min": 8,
+      "max": 17,
+      "type": 2,
+      "rain": 0,
+      "uv": null,
+      "wind": "NE"
+     },
+     {
+      "date": "2026-12-25",
+      "min": 7,
+      "max": 16,
+      "type": 2,
+      "rain": 0,
+      "uv": null,
+      "wind": "NE"
+     }
+    ],
+    "hours": [
+     {
+      "t": "2026-12-19T11:00:00Z",
+      "temp": 18,
+      "feels": 16,
+      "type": 7,
+      "rain": null,
+      "wind": 23,
+      "dir": "W",
+      "hum": 71
+     },
+     {
+      "t": "2026-12-19T12:00:00Z",
+      "temp": 17,
+      "feels": 15,
+      "type": 7,
+      "rain": 61,
+      "wind": 23,
+      "dir": "W",
+      "hum": 72
+     },
+     {
+      "t": "2026-12-19T13:00:00Z",
+      "temp": 17,
+      "feels": 14,
+      "type": 7,
+      "rain": null,
+      "wind": 24,
+      "dir": "W",
+      "hum": 74
+     },
+     {
+      "t": "2026-12-19T14:00:00Z",
+      "temp": 17,
+      "feels": 14,
+      "type": 7,
+      "rain": null,
+      "wind": 30,
+      "dir": "W",
+      "hum": 65
+     },
+     {
+      "t": "2026-12-19T15:00:00Z",
+      "temp": 16,
+      "feels": 14,
+      "type": 7,
+      "rain": 75,
+      "wind": 27,
+      "dir": "NW",
+      "hum": 66
+     },
+     {
+      "t": "2026-12-19T16:00:00Z",
+      "temp": 15,
+      "feels": 12,
+      "type": 7,
+      "rain": null,
+      "wind": 26,
+      "dir": "NW",
+      "hum": 67
+     },
+     {
+      "t": "2026-12-19T17:00:00Z",
+      "temp": 15,
+      "feels": 12,
+      "type": 7,
+      "rain": null,
+      "wind": 24,
+      "dir": "NW",
+      "hum": 65
+     },
+     {
+      "t": "2026-12-19T18:00:00Z",
+      "temp": 14,
+      "feels": 11,
+      "type": 7,
+      "rain": 92,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 71
+     },
+     {
+      "t": "2026-12-19T19:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 7,
+      "rain": null,
+      "wind": 22,
+      "dir": "NW",
+      "hum": 68
+     },
+     {
+      "t": "2026-12-19T20:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 7,
+      "rain": null,
+      "wind": 23,
+      "dir": "NW",
+      "hum": 65
+     },
+     {
+      "t": "2026-12-19T21:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 7,
+      "rain": 90,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 63
+     },
+     {
+      "t": "2026-12-19T22:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 7,
+      "rain": null,
+      "wind": 17,
+      "dir": "NW",
+      "hum": 73
+     },
+     {
+      "t": "2026-12-19T23:00:00Z",
+      "temp": 12,
+      "feels": 10,
+      "type": 7,
+      "rain": null,
+      "wind": 18,
+      "dir": "NW",
+      "hum": 75
+     },
+     {
+      "t": "2026-12-20T00:00:00Z",
+      "temp": 12,
+      "feels": 11,
+      "type": 7,
+      "rain": 98,
+      "wind": 18,
+      "dir": "NW",
+      "hum": 75
+     },
+     {
+      "t": "2026-12-20T01:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 7,
+      "rain": null,
+      "wind": 15,
+      "dir": "NW",
+      "hum": 70
+     },
+     {
+      "t": "2026-12-20T02:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 7,
+      "rain": null,
+      "wind": 16,
+      "dir": "NW",
+      "hum": 66
+     },
+     {
+      "t": "2026-12-20T03:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 7,
+      "rain": 80,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 58
+     },
+     {
+      "t": "2026-12-20T04:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 3,
+      "rain": null,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 62
+     },
+     {
+      "t": "2026-12-20T05:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 3,
+      "rain": null,
+      "wind": 19,
+      "dir": "NW",
+      "hum": 65
+     },
+     {
+      "t": "2026-12-20T06:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 3,
+      "rain": 27,
+      "wind": 23,
+      "dir": "NW",
+      "hum": 60
+     },
+     {
+      "t": "2026-12-20T07:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 2,
+      "rain": null,
+      "wind": 20,
+      "dir": "NW",
+      "hum": 59
+     },
+     {
+      "t": "2026-12-20T08:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 2,
+      "rain": null,
+      "wind": 18,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T09:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 1,
+      "rain": 2,
+      "wind": 16,
+      "dir": "NW",
+      "hum": 62
+     },
+     {
+      "t": "2026-12-20T10:00:00Z",
+      "temp": 15,
+      "feels": 13,
+      "type": 2,
+      "rain": null,
+      "wind": 18,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T11:00:00Z",
+      "temp": 15,
+      "feels": 14,
+      "type": 3,
+      "rain": null,
+      "wind": 17,
+      "dir": "NW",
+      "hum": 59
+     },
+     {
+      "t": "2026-12-20T12:00:00Z",
+      "temp": 15,
+      "feels": 13,
+      "type": 3,
+      "rain": 0,
+      "wind": 19,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T13:00:00Z",
+      "temp": 16,
+      "feels": 14,
+      "type": 3,
+      "rain": null,
+      "wind": 20,
+      "dir": "N",
+      "hum": 59
+     },
+     {
+      "t": "2026-12-20T14:00:00Z",
+      "temp": 15,
+      "feels": 13,
+      "type": 3,
+      "rain": null,
+      "wind": 20,
+      "dir": "N",
+      "hum": 60
+     },
+     {
+      "t": "2026-12-20T15:00:00Z",
+      "temp": 15,
+      "feels": 13,
+      "type": 2,
+      "rain": 0,
+      "wind": 19,
+      "dir": "N",
+      "hum": 60
+     },
+     {
+      "t": "2026-12-20T16:00:00Z",
+      "temp": 15,
+      "feels": 13,
+      "type": 2,
+      "rain": null,
+      "wind": 17,
+      "dir": "NW",
+      "hum": 61
+     },
+     {
+      "t": "2026-12-20T17:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 2,
+      "rain": null,
+      "wind": 16,
+      "dir": "NW",
+      "hum": 64
+     },
+     {
+      "t": "2026-12-20T18:00:00Z",
+      "temp": 14,
+      "feels": 12,
+      "type": 3,
+      "rain": 0,
+      "wind": 15,
+      "dir": "NW",
+      "hum": 66
+     },
+     {
+      "t": "2026-12-20T19:00:00Z",
+      "temp": 13,
+      "feels": 12,
+      "type": 2,
+      "rain": null,
+      "wind": 14,
+      "dir": "N",
+      "hum": 67
+     },
+     {
+      "t": "2026-12-20T20:00:00Z",
+      "temp": 13,
+      "feels": 11,
+      "type": 2,
+      "rain": null,
+      "wind": 13,
+      "dir": "N",
+      "hum": 70
+     },
+     {
+      "t": "2026-12-20T21:00:00Z",
+      "temp": 12,
+      "feels": 11,
+      "type": 2,
+      "rain": 0,
+      "wind": 12,
+      "dir": "N",
+      "hum": 72
+     },
+     {
+      "t": "2026-12-20T22:00:00Z",
+      "temp": 12,
+      "feels": 11,
+      "type": 2,
+      "rain": null,
+      "wind": 11,
+      "dir": "N",
+      "hum": 75
+     }
+    ]
+   }
+  },
+  "warnings": [
+   {
+    "code": "BJA",
+    "area": "Beja",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T03:55:00Z",
+    "end": "2026-12-19T18:00:00Z"
+   },
+   {
+    "code": "CBR",
+    "area": "Coimbra",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T03:55:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "FAR",
+    "area": "Faro",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Na costa Ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T03:55:00Z",
+    "end": "2026-12-19T18:00:00Z"
+   },
+   {
+    "code": "LRA",
+    "area": "Leiria",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T03:55:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "LSB",
+    "area": "Lisboa",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T03:55:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "STB",
+    "area": "Setúbal",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T03:55:00Z",
+    "end": "2026-12-19T18:00:00Z"
+   },
+   {
+    "code": "AVR",
+    "area": "Aveiro",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "AVR",
+    "area": "Aveiro",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "BRG",
+    "area": "Braga",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "BRG",
+    "area": "Braga",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral, e até 95 km/h nas terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "CBO",
+    "area": "Castelo Branco",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 70 km/h, podendo atingir 95 km/h nas terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T18:00:00Z"
+   },
+   {
+    "code": "CBR",
+    "area": "Coimbra",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "GDA",
+    "area": "Guarda",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 70 km/h, podendo atingir 95 km/h nas terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T18:00:00Z"
+   },
+   {
+    "code": "LRA",
+    "area": "Leiria",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "PTO",
+    "area": "Porto",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "PTO",
+    "area": "Porto",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e nas terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "VCT",
+    "area": "Viana do Castelo",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T12:00:00Z"
+   },
+   {
+    "code": "VCT",
+    "area": "Viana do Castelo",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral, e até 95 km/h nas terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "VRL",
+    "area": "Vila Real",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 70 km/h, podendo atingir 95 km/h nas terras altas.",
+    "start": "2026-12-19T09:00:00Z",
+    "end": "2026-12-19T18:00:00Z"
+   },
+   {
+    "code": "AVR",
+    "area": "Aveiro",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "BRG",
+    "area": "Braga",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "CBR",
+    "area": "Coimbra",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-19T15:00:00Z"
+   },
+   {
+    "code": "LRA",
+    "area": "Leiria",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-19T15:00:00Z"
+   },
+   {
+    "code": "LSB",
+    "area": "Lisboa",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-19T15:00:00Z"
+   },
+   {
+    "code": "LSB",
+    "area": "Lisboa",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e nas serras",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "PTO",
+    "area": "Porto",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "STB",
+    "area": "Setúbal",
+    "level": "yellow",
+    "type": "Vento",
+    "text": "Vento forte do quadrante oeste, com rajadas até 75 km/h, em especial no litoral e nas serras.",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T06:00:00Z"
+   },
+   {
+    "code": "VCT",
+    "area": "Viana do Castelo",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T12:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "CBO",
+    "area": "Castelo Branco",
+    "level": "yellow",
+    "type": "Neve",
+    "text": "Queda de neve acima de 1600 m de altitude, descendo a cota para 1100/1200 m, com acumulação de 10 cm acima de 1400 m.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados).",
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-20T12:00:00Z"
+   },
+   {
+    "code": "CBR",
+    "area": "Coimbra",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "GDA",
+    "area": "Guarda",
+    "level": "yellow",
+    "type": "Neve",
+    "text": "Queda de neve acima de 1600 m de altitude, descendo a cota para 1100/1200 m, com acumulação de 10 cm acima de 1400 m.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados).",
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-20T12:00:00Z"
+   },
+   {
+    "code": "LRA",
+    "area": "Leiria",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "LSB",
+    "area": "Lisboa",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "BJA",
+    "area": "Beja",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T18:00:00Z",
+    "end": "2026-12-19T21:00:00Z"
+   },
+   {
+    "code": "FAR",
+    "area": "Faro",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T18:00:00Z",
+    "end": "2026-12-19T21:00:00Z"
+   },
+   {
+    "code": "STB",
+    "area": "Setúbal",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-19T18:00:00Z",
+    "end": "2026-12-19T21:00:00Z"
+   },
+   {
+    "code": "BJA",
+    "area": "Beja",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T21:00:00Z",
+    "end": "2026-12-20T12:00:00Z"
+   },
+   {
+    "code": "FAR",
+    "area": "Faro",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima. Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T21:00:00Z",
+    "end": "2026-12-20T15:00:00Z"
+   },
+   {
+    "code": "MCN",
+    "area": "Madeira, costa norte",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T21:00:00Z",
+    "end": "2026-12-20T03:00:00Z"
+   },
+   {
+    "code": "MPS",
+    "area": "Porto Santo",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-19T21:00:00Z",
+    "end": "2026-12-20T03:00:00Z"
+   },
+   {
+    "code": "STB",
+    "area": "Setúbal",
+    "level": "red",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares).",
+    "start": "2026-12-19T21:00:00Z",
+    "end": "2026-12-20T12:00:00Z"
+   },
+   {
+    "code": "MCN",
+    "area": "Madeira, costa norte",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 6 metros e período de pico até 18 segundos, que poderão atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T03:00:00Z",
+    "end": "2026-12-20T21:00:00Z"
+   },
+   {
+    "code": "MPS",
+    "area": "Porto Santo",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 6 metros e período de pico até 18 segundos, que poderão atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T03:00:00Z",
+    "end": "2026-12-20T21:00:00Z"
+   },
+   {
+    "code": "BJA",
+    "area": "Beja",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T12:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "STB",
+    "area": "Setúbal",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T12:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "AVR",
+    "area": "Aveiro",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "BRG",
+    "area": "Braga",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "CBR",
+    "area": "Coimbra",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "FAR",
+    "area": "Faro",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "LRA",
+    "area": "Leiria",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "LSB",
+    "area": "Lisboa",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "PTO",
+    "area": "Porto",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "VCT",
+    "area": "Viana do Castelo",
+    "level": "orange",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira.",
+    "start": "2026-12-20T15:00:00Z",
+    "end": "2026-12-21T00:00:00Z"
+   },
+   {
+    "code": "MCN",
+    "area": "Madeira, costa norte",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-20T21:00:00Z",
+    "end": "2026-12-21T18:00:00Z"
+   },
+   {
+    "code": "MPS",
+    "area": "Porto Santo",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-20T21:00:00Z",
+    "end": "2026-12-21T18:00:00Z"
+   },
+   {
+    "code": "AVR",
+    "area": "Aveiro",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   },
+   {
+    "code": "BJA",
+    "area": "Beja",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   },
+   {
+    "code": "BRG",
+    "area": "Braga",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   },
+   {
+    "code": "CBR",
+    "area": "Coimbra",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   },
+   {
+    "code": "FAR",
+    "area": "Faro",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Na costa ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   },
+   {
+    "code": "LRA",
+    "area": "Leiria",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T12:00:00Z"
+   },
+   {
+    "code": "LSB",
+    "area": "Lisboa",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T12:00:00Z"
+   },
+   {
+    "code": "PTO",
+    "area": "Porto",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   },
+   {
+    "code": "STB",
+    "area": "Setúbal",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T12:00:00Z"
+   },
+   {
+    "code": "VCT",
+    "area": "Viana do Castelo",
+    "level": "yellow",
+    "type": "Agitação Marítima",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira.",
+    "start": "2026-12-21T00:00:00Z",
+    "end": "2026-12-21T09:00:00Z"
+   }
+  ],
+  "types": {
+   "-99": [
+    "---",
+    "--"
+   ],
+   "0": [
+    "Sem informação",
+    "No information"
+   ],
+   "1": [
+    "Céu limpo",
+    "Clear sky"
+   ],
+   "2": [
+    "Céu pouco nublado",
+    "Partly cloudy"
+   ],
+   "3": [
+    "Céu parcialmente nublado",
+    "Sunny intervals"
+   ],
+   "4": [
+    "Céu muito nublado ou encoberto",
+    "Cloudy "
+   ],
+   "5": [
+    "Céu nublado por nuvens altas",
+    "Cloudy (High cloud)"
+   ],
+   "6": [
+    "Aguaceiros/chuva",
+    "Showers/rain"
+   ],
+   "7": [
+    "Aguaceiros/chuva fracos",
+    "Light showers/rain"
+   ],
+   "8": [
+    "Aguaceiros/chuva fortes",
+    "Heavy showers/rain"
+   ],
+   "9": [
+    "Chuva/aguaceiros",
+    "Rain/showers"
+   ],
+   "10": [
+    "Chuva fraca ou chuvisco",
+    "Light rain"
+   ],
+   "11": [
+    "Chuva/aguaceiros forte",
+    "Heavy rain/showers"
+   ],
+   "12": [
+    "Períodos de chuva",
+    "Intermittent rain"
+   ],
+   "13": [
+    "Períodos de chuva fraca",
+    "Intermittent ligth rain"
+   ],
+   "14": [
+    "Períodos de chuva forte",
+    "Intermittent heavy rain"
+   ],
+   "15": [
+    "Chuvisco",
+    "Drizzle"
+   ],
+   "16": [
+    "Neblina",
+    "Mist"
+   ],
+   "17": [
+    "Nevoeiro ou nuvens baixas",
+    "Fog"
+   ],
+   "18": [
+    "Neve",
+    "Snow"
+   ],
+   "19": [
+    "Trovoada",
+    "Thunderstorms"
+   ],
+   "20": [
+    "Aguaceiros e possibilidade de trovoada",
+    "Showers and thunderstorms"
+   ],
+   "21": [
+    "Granizo",
+    "Hail"
+   ],
+   "22": [
+    "Geada",
+    "Frost"
+   ],
+   "23": [
+    "Chuva e possibilidade de trovoada",
+    "Rain and thunderstorms"
+   ],
+   "24": [
+    "Nebulosidade convectiva",
+    "Convective clouds"
+   ],
+   "25": [
+    "Céu com períodos de muito nublado",
+    "Partly cloudy"
+   ],
+   "26": [
+    "Nevoeiro",
+    "Fog"
+   ],
+   "27": [
+    "Céu nublado",
+    "Cloudy"
+   ],
+   "28": [
+    "Aguaceiros de neve",
+    "Snow showers"
+   ],
+   "29": [
+    "Chuva e Neve",
+    "Rain and snow"
+   ],
+   "30": [
+    "Chuva e Neve",
+    "Rain and snow"
+   ]
+  }
+ }
+}
